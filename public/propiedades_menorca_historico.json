@@ -43994,7 +43994,7 @@
     "titulo": "Casa en altos de dos dormitorios en Biniancolla, Menorca",
     "ubicacion": "Maó; Biniancolla",
     "precio": 347000,
-    "metros": 44,
+    "metros": 42,
     "metros_parcela": null,
     "habitaciones": 2,
     "banos": 1,
@@ -44027,7 +44027,7 @@
       "https://images.bonninsanso.com/6/1/propiedades_fotos_583119_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-04-19T22:19:08.017127",
-    "fecha_ultima_actualizacion": "2026-10-29T11:15:16.525397"
+    "fecha_ultima_actualizacion": "2026-11-30T02:45:01.457488"
   },
   {
     "referencia": "35892",
@@ -69527,12 +69527,12 @@
     "habitaciones": null,
     "banos": null,
     "tipo": "Local",
-    "estado": null,
+    "estado": "VENDIDO",
     "piscina": false,
     "garaje": false,
     "ascensor": false,
     "vistas_mar": false,
-    "vendido": false,
+    "vendido": true,
     "alquiler": false,
     "url_detalle": "http://www.fincasfaro.net/es/ficha/2091/",
     "inmobiliaria": "Fincas Faro",
@@ -69557,7 +69557,7 @@
       "http://www.fincasfaro.net/watermark/557636/600x600"
     ],
     "fecha_scraping": "2026-04-19T22:39:59.169418",
-    "fecha_ultima_actualizacion": "2026-10-29T11:19:05.330308"
+    "fecha_ultima_actualizacion": "2026-11-30T02:46:02.032049"
   },
   {
     "referencia": "329",
@@ -89285,7 +89285,7 @@
     "habitaciones": 2,
     "banos": 2,
     "tipo": "Apartamento",
-    "estado": "RESERVADO",
+    "estado": "VENDIDO",
     "piscina": true,
     "garaje": false,
     "ascensor": false,
@@ -89331,7 +89331,7 @@
       "https://menorcasa.com/wp-content/uploads/2026/01/Son-Parc-44.jpg"
     ],
     "fecha_scraping": "2026-04-19T22:55:52.720151",
-    "fecha_ultima_actualizacion": "2026-10-29T11:38:28.787656"
+    "fecha_ultima_actualizacion": "2026-11-30T02:51:46.169965"
   },
   {
     "referencia": "5094",
@@ -163896,12 +163896,12 @@
     "habitaciones": 2,
     "banos": 2,
     "tipo": "Apartamento",
-    "estado": "EXCLUSIVA",
+    "estado": "RESERVADO",
     "piscina": true,
     "garaje": false,
     "ascensor": false,
     "vistas_mar": false,
-    "vendido": false,
+    "vendido": true,
     "alquiler": false,
     "url_detalle": "https://menorcasa.com/es/property/front-line-apartment-with-stunning-views-in-son-parc/",
     "inmobiliaria": "Menorcasa",
@@ -163950,7 +163950,7 @@
       "https://menorcasa.com/wp-content/uploads/2026/07/Son-Parc-21.jpg"
     ],
     "fecha_scraping": "2026-10-29T11:38:11.985373",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": "2026-11-30T02:51:31.997158"
   },
   {
     "referencia": "5135",
@@ -165990,7 +165990,7 @@
     "referencia": "MEN69356",
     "titulo": "Piso en planta baja de 2 dormitorios con parking, trastero y piscina comunitaria en venta, en Ciutadella de Menorca",
     "ubicacion": "Pisos",
-    "precio": 310000,
+    "precio": 290000,
     "metros": 80,
     "metros_parcela": 80,
     "habitaciones": 2,
@@ -166027,7 +166027,7 @@
       "https://images.lucasfox.com/property/4x3_1600w/1CA4E189DF.jpg"
     ],
     "fecha_scraping": "2026-10-29T11:51:21.431530",
-    "fecha_ultima_actualizacion": "2026-11-12T02:33:13.224901"
+    "fecha_ultima_actualizacion": "2026-11-30T02:55:27.391342"
   },
   {
     "referencia": "MEN47570",
