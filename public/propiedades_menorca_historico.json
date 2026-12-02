@@ -35956,18 +35956,18 @@
     "referencia": "34649",
     "titulo": "Espectacular esquina en Ciutadella, Menorca",
     "ubicacion": "Ciutadella",
-    "precio": 6000000,
+    "precio": 5855000,
     "metros": 2148,
     "metros_parcela": 1037,
     "habitaciones": null,
     "banos": null,
     "tipo": null,
-    "estado": "ELIMINADO_WEB",
+    "estado": "",
     "piscina": false,
     "garaje": true,
     "ascensor": false,
     "vistas_mar": false,
-    "vendido": true,
+    "vendido": false,
     "alquiler": false,
     "url_detalle": "https://www.bonninsanso.com/es/compra/espectacular-esquina-en-ciutadella-menorca/34649/",
     "inmobiliaria": "Bonnin Sanso",
@@ -36039,8 +36039,7 @@
       "https://images.bonninsanso.com/1/b/propiedades_fotos_446056_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-04-19T22:12:20.326544",
-    "fecha_ultima_actualizacion": null,
-    "fecha_eliminacion": "2026-09-25T23:55:56.795261"
+    "fecha_ultima_actualizacion": "2026-12-02T17:01:09.586866"
   },
   {
     "referencia": "26633",
@@ -84493,12 +84492,12 @@
     "habitaciones": 5,
     "banos": 2,
     "tipo": "Villa",
-    "estado": null,
+    "estado": "ELIMINADO_WEB",
     "piscina": true,
     "garaje": true,
     "ascensor": false,
     "vistas_mar": true,
-    "vendido": false,
+    "vendido": true,
     "alquiler": false,
     "url_detalle": "https://www.fincasseminari.com/propiedad-venta.php?id=1742",
     "inmobiliaria": "Fincas Seminari",
@@ -84580,7 +84579,8 @@
       "https://www.fincasseminari.com/panel/inmuebles/1742/med/36"
     ],
     "fecha_scraping": "2026-04-19T22:52:07.011126",
-    "fecha_ultima_actualizacion": "2026-10-29T11:37:03.500941"
+    "fecha_ultima_actualizacion": "2026-10-29T11:37:03.500941",
+    "fecha_eliminacion": "2026-12-02T17:11:48.810176"
   },
   {
     "referencia": "207-3111",
@@ -95721,7 +95721,7 @@
     "titulo": "Majestuoso Local en el Corazón de Mahón",
     "ubicacion": "Maó",
     "precio": 900000,
-    "metros": 478,
+    "metros": 394,
     "metros_parcela": null,
     "habitaciones": 0,
     "banos": 3,
@@ -95735,12 +95735,12 @@
     "alquiler": false,
     "url_detalle": "https://www.ponsmorales.com/es/venta/ref-4651",
     "inmobiliaria": "Pons Morales",
-    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4651/18231690.jpg",
+    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4651/18231695.jpg",
     "galeria": [
-      "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4651/18231690.jpg"
+      "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4651/18231695.jpg"
     ],
     "fecha_scraping": "2026-04-19T22:59:06.891214",
-    "fecha_ultima_actualizacion": "2026-11-19T02:49:31.706886"
+    "fecha_ultima_actualizacion": "2026-12-02T17:17:39.702345"
   },
   {
     "referencia": "4656",
@@ -96443,9 +96443,9 @@
     "alquiler": false,
     "url_detalle": "https://www.ponsmorales.com/es/venta/ref-4816",
     "inmobiliaria": "Pons Morales",
-    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4816/25114315.jpg",
+    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4816/30834926.jpg",
     "galeria": [
-      "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4816/25114315.jpg"
+      "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4816/30834926.jpg"
     ],
     "fecha_scraping": "2026-04-19T22:59:06.900511",
     "fecha_ultima_actualizacion": "2026-10-29T11:53:59.276599"
@@ -119214,12 +119214,12 @@
     "habitaciones": 3,
     "banos": null,
     "tipo": "Piso",
-    "estado": null,
+    "estado": "VENDIDO",
     "piscina": false,
     "garaje": false,
     "ascensor": false,
     "vistas_mar": false,
-    "vendido": false,
+    "vendido": true,
     "alquiler": false,
     "url_detalle": "http://www.fincasfaro.net/es/ficha/2119/",
     "inmobiliaria": "Fincas Faro",
@@ -119259,11 +119259,11 @@
       "http://www.fincasfaro.net/watermark/605785/380x380",
       "http://www.fincasfaro.net/watermark/605786/380x380",
       "http://www.fincasfaro.net/watermark/615332/600x600",
-      "http://www.fincasfaro.net/watermark/615647/600x600",
+      "http://www.fincasfaro.net/watermark/615795/600x600",
       "http://www.fincasfaro.net/watermark/615093/600x600"
     ],
     "fecha_scraping": "2026-05-12T22:17:29.219237",
-    "fecha_ultima_actualizacion": "2026-11-15T01:06:36.132202"
+    "fecha_ultima_actualizacion": "2026-12-02T17:07:58.737857"
   },
   {
     "referencia": "4900",
@@ -120811,7 +120811,7 @@
     "referencia": "1051",
     "titulo": "Planta baja con plaza de parking y trastero",
     "ubicacion": "Ciutadella",
-    "precio": 310000,
+    "precio": 290000,
     "metros": 80,
     "metros_parcela": null,
     "habitaciones": null,
@@ -120831,7 +120831,7 @@
       "https://media.mobiliagestion.es/Portals/inmobomenorca/Images/1051/26244319-large.jpg"
     ],
     "fecha_scraping": "2026-05-19T22:21:50.581756",
-    "fecha_ultima_actualizacion": "2026-10-29T11:53:59.277483"
+    "fecha_ultima_actualizacion": "2026-12-02T17:17:39.703026"
   },
   {
     "referencia": "4924",
@@ -140625,7 +140625,7 @@
     "referencia": "93601",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 386000,
+    "precio": 380000,
     "metros": 81,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -140665,7 +140665,7 @@
       "https://images.bonninsanso.com/2/d/propiedades_fotos_736380_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-07-29T22:05:44.979138",
-    "fecha_ultima_actualizacion": "2026-11-29T02:05:07.879427"
+    "fecha_ultima_actualizacion": "2026-12-02T17:05:25.764635"
   },
   {
     "referencia": "93603",
@@ -140713,7 +140713,7 @@
     "referencia": "93604",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 391000,
+    "precio": 385000,
     "metros": 82,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -140753,7 +140753,7 @@
       "https://images.bonninsanso.com/a/1/propiedades_fotos_736387_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-07-29T22:05:50.737590",
-    "fecha_ultima_actualizacion": "2026-11-29T02:05:10.752108"
+    "fecha_ultima_actualizacion": "2026-12-02T17:05:28.577804"
   },
   {
     "referencia": "93605",
@@ -140801,7 +140801,7 @@
     "referencia": "93606",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 376000,
+    "precio": 370000,
     "metros": 80,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -140837,13 +140837,13 @@
       "https://images.bonninsanso.com/a/d/promociones_fotos_1882_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-07-29T22:05:55.589916",
-    "fecha_ultima_actualizacion": "2026-11-29T02:05:13.633858"
+    "fecha_ultima_actualizacion": "2026-12-02T17:05:31.394657"
   },
   {
     "referencia": "93607",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 380000,
+    "precio": 375000,
     "metros": 82,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -140882,13 +140882,13 @@
       "https://images.bonninsanso.com/0/a/propiedades_fotos_736393_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-07-29T22:05:58.080238",
-    "fecha_ultima_actualizacion": "2026-11-29T02:05:15.276520"
+    "fecha_ultima_actualizacion": "2026-12-02T17:05:32.862383"
   },
   {
     "referencia": "93608",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 391000,
+    "precio": 385000,
     "metros": 82,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -140928,13 +140928,13 @@
       "https://images.bonninsanso.com/9/3/propiedades_fotos_736401_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-07-29T22:06:00.476602",
-    "fecha_ultima_actualizacion": "2026-11-29T02:05:16.708687"
+    "fecha_ultima_actualizacion": "2026-12-02T17:05:34.261528"
   },
   {
     "referencia": "93609",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 396000,
+    "precio": 390000,
     "metros": 82,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -140974,13 +140974,13 @@
       "https://images.bonninsanso.com/4/6/propiedades_fotos_736410_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-07-29T22:06:07.061361",
-    "fecha_ultima_actualizacion": "2026-11-29T02:05:18.161930"
+    "fecha_ultima_actualizacion": "2026-12-02T17:05:35.802607"
   },
   {
     "referencia": "93610",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 385000,
+    "precio": 380000,
     "metros": 82,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -141019,13 +141019,13 @@
       "https://images.bonninsanso.com/3/8/propiedades_fotos_736414_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-07-29T22:06:09.646503",
-    "fecha_ultima_actualizacion": "2026-11-29T02:05:19.627459"
+    "fecha_ultima_actualizacion": "2026-12-02T17:05:37.198781"
   },
   {
     "referencia": "93611",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 381000,
+    "precio": 375000,
     "metros": 80,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -141061,13 +141061,13 @@
       "https://images.bonninsanso.com/a/d/promociones_fotos_1882_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-07-29T22:06:11.651798",
-    "fecha_ultima_actualizacion": "2026-11-29T02:05:21.161224"
+    "fecha_ultima_actualizacion": "2026-12-02T17:05:38.567091"
   },
   {
     "referencia": "93612",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 385000,
+    "precio": 380000,
     "metros": 82,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -141106,13 +141106,13 @@
       "https://images.bonninsanso.com/9/4/propiedades_fotos_736417_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-07-29T22:06:13.663748",
-    "fecha_ultima_actualizacion": "2026-11-29T02:05:22.672866"
+    "fecha_ultima_actualizacion": "2026-12-02T17:05:40.251578"
   },
   {
     "referencia": "93613",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 396000,
+    "precio": 390000,
     "metros": 82,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -141152,13 +141152,13 @@
       "https://images.bonninsanso.com/b/a/propiedades_fotos_736421_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-07-29T22:06:16.077853",
-    "fecha_ultima_actualizacion": "2026-11-29T02:05:24.117271"
+    "fecha_ultima_actualizacion": "2026-12-02T17:05:41.659220"
   },
   {
     "referencia": "93614",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 401000,
+    "precio": 395000,
     "metros": 82,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -141198,7 +141198,7 @@
       "https://images.bonninsanso.com/1/9/propiedades_fotos_736428_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-07-29T22:06:18.810150",
-    "fecha_ultima_actualizacion": "2026-11-29T02:05:25.558753"
+    "fecha_ultima_actualizacion": "2026-12-02T17:05:43.059630"
   },
   {
     "referencia": "93615",
@@ -141246,7 +141246,7 @@
     "referencia": "93616",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 386000,
+    "precio": 380000,
     "metros": 80,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -141282,13 +141282,13 @@
       "https://images.bonninsanso.com/a/d/promociones_fotos_1882_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-07-29T22:06:23.272541",
-    "fecha_ultima_actualizacion": "2026-11-29T02:05:28.443285"
+    "fecha_ultima_actualizacion": "2026-12-02T17:05:45.890782"
   },
   {
     "referencia": "93617",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 390000,
+    "precio": 385000,
     "metros": 82,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -141327,7 +141327,7 @@
       "https://images.bonninsanso.com/6/a/propiedades_fotos_736434_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-07-29T22:06:25.875831",
-    "fecha_ultima_actualizacion": "2026-11-29T02:05:30.037706"
+    "fecha_ultima_actualizacion": "2026-12-02T17:05:47.259730"
   },
   {
     "referencia": "93618",
@@ -141379,7 +141379,7 @@
     "referencia": "93625",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 366000,
+    "precio": 360000,
     "metros": 81,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -141418,13 +141418,13 @@
       "https://images.bonninsanso.com/c/c/propiedades_fotos_736473_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-07-29T22:06:29.946390",
-    "fecha_ultima_actualizacion": "2026-11-29T02:05:41.648390"
+    "fecha_ultima_actualizacion": "2026-12-02T17:05:58.548773"
   },
   {
     "referencia": "93627",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 391000,
+    "precio": 385000,
     "metros": 82,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -141464,13 +141464,13 @@
       "https://images.bonninsanso.com/7/f/propiedades_fotos_736477_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-07-29T22:06:31.961801",
-    "fecha_ultima_actualizacion": "2026-11-29T02:05:44.548080"
+    "fecha_ultima_actualizacion": "2026-12-02T17:06:01.365158"
   },
   {
     "referencia": "93629",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 376000,
+    "precio": 370000,
     "metros": 80,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -141506,7 +141506,7 @@
       "https://images.bonninsanso.com/3/7/promociones_fotos_1887_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-07-29T22:06:34.220972",
-    "fecha_ultima_actualizacion": "2026-11-29T02:05:45.992091"
+    "fecha_ultima_actualizacion": "2026-12-02T17:06:02.756661"
   },
   {
     "referencia": "52921",
@@ -142473,12 +142473,12 @@
     "habitaciones": 5,
     "banos": 4,
     "tipo": "Chalet",
-    "estado": null,
+    "estado": "RESERVADO",
     "piscina": true,
     "garaje": true,
     "ascensor": false,
     "vistas_mar": true,
-    "vendido": false,
+    "vendido": true,
     "alquiler": false,
     "url_detalle": "https://www.fincasseminari.com/propiedad-venta.php?id=1763",
     "inmobiliaria": "Fincas Seminari",
@@ -142542,7 +142542,7 @@
       "https://www.fincasseminari.com/panel/inmuebles/1763/med/33"
     ],
     "fecha_scraping": "2026-07-30T22:13:03.065370",
-    "fecha_ultima_actualizacion": "2026-10-29T12:26:12.637285"
+    "fecha_ultima_actualizacion": "2026-12-02T17:11:57.923596"
   },
   {
     "referencia": "25832299",
@@ -143624,7 +143624,7 @@
     "metros_parcela": null,
     "habitaciones": 3,
     "banos": 1,
-    "tipo": "Finca",
+    "tipo": "Casa",
     "estado": "",
     "piscina": false,
     "garaje": false,
@@ -143645,7 +143645,7 @@
     "referencia": "93729",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 376000,
+    "precio": 370000,
     "metros": 82,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -143684,7 +143684,7 @@
       "https://images.bonninsanso.com/7/d/propiedades_fotos_736455_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-08-01T22:01:32.001361",
-    "fecha_ultima_actualizacion": "2026-11-29T02:06:00.638394"
+    "fecha_ultima_actualizacion": "2026-12-02T17:06:16.900995"
   },
   {
     "referencia": "24408977",
@@ -155022,7 +155022,7 @@
     "referencia": "26661906",
     "titulo": "Primer piso en Es Mercadal",
     "ubicacion": "Es Mercadal",
-    "precio": 240000,
+    "precio": 225000,
     "metros": 50,
     "metros_parcela": null,
     "habitaciones": null,
@@ -155037,12 +155037,12 @@
     "alquiler": false,
     "url_detalle": "https://www.casasenmenorca.com/inmueble/primer-piso-en-es-mercadal/26661906",
     "inmobiliaria": "Casas en Menorca",
-    "imagen_destacada": "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31082063/Tphoto/ID4f46da01-0000-0500-0000-00001a74d401.jpg",
+    "imagen_destacada": "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31082063/Tphoto/ID4f46da01-0000-0500-0000-00001a74d403.jpg",
     "galeria": [
-      "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31082063/Tphoto/ID4f46da01-0000-0500-0000-00001a74d401.jpg"
+      "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31082063/Tphoto/ID4f46da01-0000-0500-0000-00001a74d403.jpg"
     ],
     "fecha_scraping": "2026-09-23T23:32:31.214641",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": "2026-12-02T17:11:34.925564"
   },
   {
     "referencia": "26629240",
@@ -157309,7 +157309,7 @@
     "ubicacion": "Alaior",
     "precio": 580000,
     "metros": 234,
-    "metros_parcela": null,
+    "metros_parcela": 191,
     "habitaciones": 3,
     "banos": 1,
     "tipo": "Local",
@@ -157329,7 +157329,9 @@
       "https://images.bonninsanso.com/f/4/propiedades_fotos_729692_w1200_h900_wm.jpg",
       "https://images.bonninsanso.com/d/e/propiedades_fotos_729694_w1200_h900_wm.jpg",
       "https://images.bonninsanso.com/0/5/propiedades_fotos_729698_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/6/a/propiedades_fotos_732744_w1200_h900_wm.jpg",
       "https://images.bonninsanso.com/0/a/propiedades_fotos_729695_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/7/c/propiedades_fotos_732747_w1200_h900_wm.jpg",
       "https://images.bonninsanso.com/9/1/propiedades_fotos_729696_w1200_h900_wm.jpg",
       "https://images.bonninsanso.com/a/4/propiedades_fotos_729699_w1200_h900_wm.jpg",
       "https://images.bonninsanso.com/c/e/propiedades_fotos_729690_w1200_h900_wm.jpg",
@@ -157340,6 +157342,8 @@
       "https://images.bonninsanso.com/3/4/propiedades_fotos_729682_w1200_h900_wm.jpg",
       "https://images.bonninsanso.com/8/8/propiedades_fotos_729681_w1200_h900_wm.jpg",
       "https://images.bonninsanso.com/5/7/propiedades_fotos_729684_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/9/e/propiedades_fotos_732746_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/2/3/propiedades_fotos_732745_w1200_h900_wm.jpg",
       "https://images.bonninsanso.com/8/6/propiedades_fotos_729679_w1200_h900_wm.jpg",
       "https://images.bonninsanso.com/d/c/propiedades_fotos_729677_w1200_h900_wm.jpg",
       "https://images.bonninsanso.com/6/4/propiedades_fotos_729676_w1200_h900_wm.jpg",
@@ -157348,7 +157352,7 @@
       "https://images.bonninsanso.com/a/5/propiedades_fotos_729705_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-10-07T00:31:50.738811",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": "2026-12-02T17:06:21.017966"
   },
   {
     "referencia": "93838",
@@ -161972,12 +161976,12 @@
     "habitaciones": null,
     "banos": null,
     "tipo": "Piso",
-    "estado": null,
+    "estado": "ELIMINADO_WEB",
     "piscina": false,
     "garaje": false,
     "ascensor": false,
     "vistas_mar": false,
-    "vendido": false,
+    "vendido": true,
     "alquiler": false,
     "url_detalle": "https://inmomenorcacentro.com/propiedad.php?id=1658",
     "inmobiliaria": "Inmo Menorca Centro",
@@ -161997,7 +162001,8 @@
       "https://inmomenorcacentro.com/panel/inmuebles/1658/img/05. PATIO - piso_ciutadella_patio_alfonsxiii (11).jpg"
     ],
     "fecha_scraping": "2026-10-22T23:57:22.379998",
-    "fecha_ultima_actualizacion": "2026-11-18T02:51:42.681522"
+    "fecha_ultima_actualizacion": "2026-11-18T02:51:42.681522",
+    "fecha_eliminacion": "2026-12-02T17:00:02.684287"
   },
   {
     "referencia": "93733",
@@ -167430,12 +167435,12 @@
     "habitaciones": 2,
     "banos": 1,
     "tipo": "Edificio",
-    "estado": "",
+    "estado": "ELIMINADO_WEB",
     "piscina": false,
     "garaje": true,
     "ascensor": false,
     "vistas_mar": false,
-    "vendido": false,
+    "vendido": true,
     "alquiler": false,
     "url_detalle": "https://www.bonninsanso.com/es/compra/edificio-con-caracter-y-multiples-posibilidades-en-pleno-centro-de-mahon-menorca/93409/",
     "inmobiliaria": "Bonnin Sanso",
@@ -167480,7 +167485,8 @@
       "https://images.bonninsanso.com/9/c/propiedades_fotos_721247_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-10-30T00:51:49.365275",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": null,
+    "fecha_eliminacion": "2026-12-02T17:00:58.969565"
   },
   {
     "referencia": "93832",
@@ -167807,14 +167813,14 @@
   },
   {
     "referencia": "MEN74432",
-    "titulo": "Encantador apartamento en el Poblado de Pescadores de Binibeca Vell con vistas al mar",
+    "titulo": "Encantador piso con vistas al mar en venta en el Poblado de Pescadores de Binibeca Vell",
     "ubicacion": "Pisos",
     "precio": 375000,
     "metros": 35,
     "metros_parcela": 35,
     "habitaciones": 1,
     "banos": 1,
-    "tipo": "Apartamento",
+    "tipo": "Piso",
     "estado": "",
     "piscina": false,
     "garaje": false,
@@ -167844,7 +167850,7 @@
       "https://images.lucasfox.com/property/4x3_1600w/CA8FF36886.jpg"
     ],
     "fecha_scraping": "2026-10-31T00:39:33.457719",
-    "fecha_ultima_actualizacion": "2026-11-15T01:15:55.922342"
+    "fecha_ultima_actualizacion": "2026-12-02T17:17:00.424405"
   },
   {
     "referencia": "2150",
@@ -171210,9 +171216,9 @@
     "titulo": "Adosado para renovar con jardín y vistas parciales al mar en Sa Farola",
     "ubicacion": "Ciutadella; Sa Farola",
     "precio": 950000,
-    "metros": 359,
+    "metros": 205,
     "metros_parcela": null,
-    "habitaciones": 6,
+    "habitaciones": 4,
     "banos": null,
     "tipo": "Chalet",
     "estado": "",
@@ -171229,7 +171235,7 @@
       "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4985/29216807.jpg"
     ],
     "fecha_scraping": "2026-11-07T01:10:23.866888",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": "2026-12-02T17:17:39.702718"
   },
   {
     "referencia": "20684635",
@@ -172421,7 +172427,7 @@
     "referencia": "Ref. 7819",
     "titulo": "Hortal con gran potencial y licencia de obras en vigor, a tan solo 1 km de Ciutadella.",
     "ubicacion": "Ciutadella",
-    "precio": 365000,
+    "precio": 360000,
     "metros": null,
     "metros_parcela": 101,
     "habitaciones": 3,
@@ -172441,7 +172447,7 @@
       "https://fincasllongas.com/files/7736-7-800x480.jpg?v=1794911275"
     ],
     "fecha_scraping": "2026-11-18T02:48:49.196579",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": "2026-12-02T16:49:58.419058"
   },
   {
     "referencia": "Ref. 7818",
@@ -173042,12 +173048,12 @@
     "habitaciones": 2,
     "banos": 2,
     "tipo": null,
-    "estado": "",
+    "estado": "ELIMINADO_WEB",
     "piscina": true,
     "garaje": false,
     "ascensor": false,
     "vistas_mar": false,
-    "vendido": false,
+    "vendido": true,
     "alquiler": false,
     "url_detalle": "https://www.bonninsanso.com/es/compra/un-encantador-refugio-con-piscina-privada-en-trebaluger-menorca/93977/",
     "inmobiliaria": "Bonnin Sanso",
@@ -173072,7 +173078,8 @@
       "https://images.bonninsanso.com/b/8/propiedades_fotos_736239_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-11-19T02:37:59.092642",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": null,
+    "fecha_eliminacion": "2026-12-02T17:00:58.969600"
   },
   {
     "referencia": "37317",
@@ -173939,18 +173946,18 @@
     "referencia": "4584",
     "titulo": "Piso reformado con carácter en el centro histórico de Mahón",
     "ubicacion": "Maó",
-    "precio": 580000,
+    "precio": null,
     "metros": 163,
     "metros_parcela": null,
     "habitaciones": 3,
     "banos": null,
     "tipo": "Piso",
-    "estado": "",
+    "estado": "RESERVADO",
     "piscina": false,
     "garaje": false,
     "ascensor": false,
     "vistas_mar": false,
-    "vendido": false,
+    "vendido": true,
     "alquiler": false,
     "url_detalle": "https://www.ponsmorales.com/es/venta/ref-4584",
     "inmobiliaria": "Pons Morales",
@@ -173959,7 +173966,7 @@
       "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4584/17423029.jpg"
     ],
     "fecha_scraping": "2026-11-21T02:25:12.790990",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": "2026-12-02T17:17:39.702283"
   },
   {
     "referencia": "4988",
@@ -173980,9 +173987,9 @@
     "alquiler": false,
     "url_detalle": "https://www.ponsmorales.com/es/venta/ref-4988",
     "inmobiliaria": "Pons Morales",
-    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4988/29323044.jpg",
+    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4988/30840022.jpg",
     "galeria": [
-      "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4988/29323044.jpg"
+      "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4988/30840022.jpg"
     ],
     "fecha_scraping": "2026-11-21T02:25:12.810553",
     "fecha_ultima_actualizacion": "2026-11-22T01:27:46.369616"
@@ -175560,7 +175567,7 @@
     "referencia": "93619",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 454000,
+    "precio": 449000,
     "metros": 82,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -175600,13 +175607,13 @@
       "https://images.bonninsanso.com/b/4/propiedades_fotos_736442_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-11-29T02:05:32.906963",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": "2026-12-02T17:05:50.065737"
   },
   {
     "referencia": "93620",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 460000,
+    "precio": 454000,
     "metros": 82,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -175645,13 +175652,13 @@
       "https://images.bonninsanso.com/6/f/propiedades_fotos_736445_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-11-29T02:05:34.361807",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": "2026-12-02T17:05:51.450141"
   },
   {
     "referencia": "93621",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 446000,
+    "precio": 441000,
     "metros": 82,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -175687,13 +175694,13 @@
       "https://images.bonninsanso.com/a/d/promociones_fotos_1882_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-11-29T02:05:35.817200",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": "2026-12-02T17:05:52.863970"
   },
   {
     "referencia": "93622",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 460000,
+    "precio": 454000,
     "metros": 82,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -175732,13 +175739,13 @@
       "https://images.bonninsanso.com/d/6/propiedades_fotos_736448_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-11-29T02:05:37.271974",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": "2026-12-02T17:05:54.235438"
   },
   {
     "referencia": "93623",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 454000,
+    "precio": 449000,
     "metros": 82,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -175778,7 +175785,7 @@
       "https://images.bonninsanso.com/d/a/propiedades_fotos_736452_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-11-29T02:05:38.711201",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": "2026-12-02T17:05:55.637609"
   },
   {
     "referencia": "93748",
@@ -176096,6 +176103,622 @@
       "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4653/30810460.jpg"
     ],
     "fecha_scraping": "2026-12-01T10:10:51.287989",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "Ref. 7823",
+    "titulo": "Chalet en primera línea de mar con licencia turística en Cap d’Artrutx",
+    "ubicacion": "Ciutadella; Cap d'Artrutx; Ciutadella",
+    "precio": 990000,
+    "metros": null,
+    "metros_parcela": 101,
+    "habitaciones": 3,
+    "banos": 2,
+    "tipo": "Chalet",
+    "estado": null,
+    "piscina": true,
+    "garaje": false,
+    "ascensor": false,
+    "vistas_mar": true,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://fincasllongas.com/propiedad/chalet-en-primera-linea-de-mar-con-licencia-turistica-en-cap-dartrutx/",
+    "inmobiliaria": "Fincas Llongas",
+    "imagen_destacada": "https://fincasllongas.com/files/whatsapp-image-2026-11-26-at-13.03.46-4-800x480.jpeg?v=1796128792",
+    "galeria": [
+      "https://fincasllongas.com/files/whatsapp-image-2026-11-26-at-13.03.46-4-800x480.jpeg?v=1796128792",
+      "https://fincasllongas.com/files/whatsapp-image-2026-11-26-at-13.03.44-7-800x480.jpeg?v=1796128764",
+      "https://fincasllongas.com/files/whatsapp-image-2026-11-26-at-13.03.44-9-800x480.jpeg?v=1796128767",
+      "https://fincasllongas.com/files/whatsapp-image-2026-11-26-at-13.03.44-11-800x480.jpeg?v=1796128769",
+      "https://fincasllongas.com/files/whatsapp-image-2026-11-26-at-13.03.45-11-800x480.jpeg?v=1796128780",
+      "https://fincasllongas.com/files/whatsapp-image-2026-11-26-at-13.03.45-10-800x480.jpeg?v=1796128777",
+      "https://fincasllongas.com/files/whatsapp-image-2026-11-26-at-13.03.45-9-800x480.jpeg?v=1796128774",
+      "https://fincasllongas.com/files/whatsapp-image-2026-11-26-at-13.03.45-13-800x480.jpeg?v=1796128782",
+      "https://fincasllongas.com/files/whatsapp-image-2026-11-26-at-13.03.45-14-800x480.jpeg?v=1796128785",
+      "https://fincasllongas.com/files/whatsapp-image-2026-11-26-at-13.03.46-1-800x480.jpeg?v=1796128787",
+      "https://fincasllongas.com/files/whatsapp-image-2026-11-26-at-13.03.46-3-800x480.jpeg?v=1796128790",
+      "https://fincasllongas.com/files/whatsapp-image-2026-11-26-at-13.03.46-9-800x480.jpeg?v=1796128795",
+      "https://fincasllongas.com/files/whatsapp-image-2026-11-26-at-13.03.45-16-800x480.jpeg?v=1796196696",
+      "https://fincasllongas.com/files/whatsapp-image-2026-11-26-at-13.03.46-800x480.jpeg?v=1796128797",
+      "https://fincasllongas.com/files/whatsapp-image-2026-11-26-at-13.03.44-800x480.jpeg?v=1796128772"
+    ],
+    "fecha_scraping": "2026-12-02T16:49:50.740490",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "5016",
+    "titulo": "GARAJE EN CIUTADELLA",
+    "ubicacion": "Ciutadella",
+    "precio": 787500,
+    "metros": 118,
+    "metros_parcela": null,
+    "habitaciones": null,
+    "banos": null,
+    "tipo": "Garaje",
+    "estado": "",
+    "piscina": false,
+    "garaje": true,
+    "ascensor": false,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.inmobiliariaartrutx.com/detalles-propiedad.php?id_p=4560",
+    "inmobiliaria": "Inmobiliaria Artrutx",
+    "imagen_destacada": "",
+    "galeria": [],
+    "fecha_scraping": "2026-12-02T16:59:26.957340",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "5015",
+    "titulo": "CHALET EN 1ª LÍNEA DE MAR",
+    "ubicacion": "Ciutadella; Cap d'Artrutx",
+    "precio": 990000,
+    "metros": 101,
+    "metros_parcela": 498,
+    "habitaciones": 3,
+    "banos": 2,
+    "tipo": "Chalet",
+    "estado": "LICENCIA TURÍSTICA",
+    "piscina": true,
+    "garaje": true,
+    "ascensor": false,
+    "vistas_mar": true,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.inmobiliariaartrutx.com/detalles-propiedad.php?id_p=4559",
+    "inmobiliaria": "Inmobiliaria Artrutx",
+    "imagen_destacada": "https://www.inmobiliariaartrutx.com/panel/inmuebles/4559/img/01.jpg",
+    "galeria": [
+      "https://www.inmobiliariaartrutx.com/panel/inmuebles/4559/img/01.jpg",
+      "https://www.inmobiliariaartrutx.com/panel/inmuebles/4559/img/02.jpg",
+      "https://www.inmobiliariaartrutx.com/panel/inmuebles/4559/img/03.jpg",
+      "https://www.inmobiliariaartrutx.com/panel/inmuebles/4559/img/04.jpg",
+      "https://www.inmobiliariaartrutx.com/panel/inmuebles/4559/img/05.jpg",
+      "https://www.inmobiliariaartrutx.com/panel/inmuebles/4559/img/06.jpg",
+      "https://www.inmobiliariaartrutx.com/panel/inmuebles/4559/img/07.jpg",
+      "https://www.inmobiliariaartrutx.com/panel/inmuebles/4559/img/08.jpg",
+      "https://www.inmobiliariaartrutx.com/panel/inmuebles/4559/img/09.jpg",
+      "https://www.inmobiliariaartrutx.com/panel/inmuebles/4559/img/10.jpg",
+      "https://www.inmobiliariaartrutx.com/panel/inmuebles/4559/img/11.jpg",
+      "https://www.inmobiliariaartrutx.com/panel/inmuebles/4559/img/12.jpg",
+      "https://www.inmobiliariaartrutx.com/panel/inmuebles/4559/img/13.jpg",
+      "https://www.inmobiliariaartrutx.com/panel/inmuebles/4559/img/14.jpg",
+      "https://www.inmobiliariaartrutx.com/panel/inmuebles/4559/img/15.jpg"
+    ],
+    "fecha_scraping": "2026-12-02T16:59:39.905640",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "37265",
+    "titulo": "Gran chalet con licencia turística en Cala Morell, Ciutadella, Menorca",
+    "ubicacion": "Ciutadella",
+    "precio": 1295000,
+    "metros": 181,
+    "metros_parcela": 1308,
+    "habitaciones": 3,
+    "banos": 2,
+    "tipo": "Chalet",
+    "estado": "",
+    "piscina": true,
+    "garaje": true,
+    "ascensor": false,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.bonninsanso.com/es/compra/gran-chalet-con-licencia-turistica-en-cala-morell-ciutadella-menorca/37265/",
+    "inmobiliaria": "Bonnin Sanso",
+    "imagen_destacada": "https://images.bonninsanso.com/2/e/propiedades_fotos_737107_w1200_h900_wm.jpg",
+    "galeria": [
+      "https://images.bonninsanso.com/2/e/propiedades_fotos_737107_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/5/5/propiedades_fotos_737133_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/a/8/propiedades_fotos_737128_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/a/c/propiedades_fotos_737134_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/a/8/propiedades_fotos_737137_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/8/c/propiedades_fotos_737120_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/3/5/propiedades_fotos_737126_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/2/5/propiedades_fotos_737130_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/7/4/propiedades_fotos_737135_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/5/6/propiedades_fotos_737119_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/6/1/propiedades_fotos_737125_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/f/6/propiedades_fotos_737129_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/0/5/propiedades_fotos_737127_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/6/f/propiedades_fotos_737090_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/2/b/propiedades_fotos_737094_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/5/c/propiedades_fotos_737100_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/2/2/propiedades_fotos_737101_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/f/c/propiedades_fotos_737103_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/d/6/propiedades_fotos_737104_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/c/2/propiedades_fotos_737105_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/4/f/propiedades_fotos_737108_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/8/9/propiedades_fotos_737109_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/5/d/propiedades_fotos_737110_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/8/b/propiedades_fotos_737111_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/f/5/propiedades_fotos_737112_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/3/1/propiedades_fotos_737115_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/6/1/propiedades_fotos_737118_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/2/7/propiedades_fotos_737122_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/1/0/propiedades_fotos_737124_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/d/3/propiedades_fotos_737138_w1200_h900_wm.jpg"
+    ],
+    "fecha_scraping": "2026-12-02T17:06:04.178880",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "93821",
+    "titulo": "Parcela en una zona tranquila de Trebalúger, Es Castell, Menorca",
+    "ubicacion": "Es Castell",
+    "precio": 143000,
+    "metros": null,
+    "metros_parcela": 764,
+    "habitaciones": null,
+    "banos": null,
+    "tipo": "Solar",
+    "estado": "",
+    "piscina": false,
+    "garaje": false,
+    "ascensor": false,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.bonninsanso.com/es/compra/parcela-en-una-zona-tranquila-de-trebaluger-es-castell-menorca/93821/",
+    "inmobiliaria": "Bonnin Sanso",
+    "imagen_destacada": "https://images.bonninsanso.com/9/2/propiedades_fotos_735704_w1200_h900_wm.jpg",
+    "galeria": [
+      "https://images.bonninsanso.com/9/2/propiedades_fotos_735704_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/9/5/propiedades_fotos_735705_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/9/f/propiedades_fotos_735706_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/0/9/propiedades_fotos_735707_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/5/9/propiedades_fotos_735708_w1200_h900_wm.jpg"
+    ],
+    "fecha_scraping": "2026-12-02T17:06:54.320479",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "93902",
+    "titulo": "Chalet con vistas al campo en Cala en Porter, Menorca",
+    "ubicacion": "Calan Porter",
+    "precio": 495000,
+    "metros": 91,
+    "metros_parcela": 490,
+    "habitaciones": 3,
+    "banos": 1,
+    "tipo": "Chalet",
+    "estado": "",
+    "piscina": false,
+    "garaje": false,
+    "ascensor": false,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.bonninsanso.com/es/compra/chalet-con-vistas-al-campo-en-cala-en-porter-menorca/93902/",
+    "inmobiliaria": "Bonnin Sanso",
+    "imagen_destacada": "https://images.bonninsanso.com/6/9/propiedades_fotos_737652_w1200_h900_wm.jpg",
+    "galeria": [
+      "https://images.bonninsanso.com/6/9/propiedades_fotos_737652_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/6/2/propiedades_fotos_737649_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/7/f/propiedades_fotos_737648_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/4/7/propiedades_fotos_737654_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/b/2/propiedades_fotos_737653_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/c/6/propiedades_fotos_737676_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/2/a/propiedades_fotos_737674_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/0/9/propiedades_fotos_737672_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/7/1/propiedades_fotos_737667_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/0/9/propiedades_fotos_737666_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/8/f/propiedades_fotos_737669_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/9/5/propiedades_fotos_737670_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/4/a/propiedades_fotos_737665_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/5/a/propiedades_fotos_737664_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/a/f/propiedades_fotos_737662_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/a/4/propiedades_fotos_737661_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/8/a/propiedades_fotos_737656_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/0/a/propiedades_fotos_737651_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/d/8/propiedades_fotos_737677_w1200_h900_wm.jpg"
+    ],
+    "fecha_scraping": "2026-12-02T17:07:13.161391",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "93933",
+    "titulo": "Solar urbano en excelente ubicación con gran potencial residencial, Alayor, Menorca",
+    "ubicacion": "Alaior",
+    "precio": 395000,
+    "metros": null,
+    "metros_parcela": 1591,
+    "habitaciones": null,
+    "banos": null,
+    "tipo": "Solar",
+    "estado": "",
+    "piscina": false,
+    "garaje": false,
+    "ascensor": false,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.bonninsanso.com/es/compra/solar-urbano-en-excelente-ubicacion-con-gran-potencial-residencial-alayor-menorca/93933/",
+    "inmobiliaria": "Bonnin Sanso",
+    "imagen_destacada": "https://images.bonninsanso.com/9/1/propiedades_fotos_734451_w1200_h900_wm.jpg",
+    "galeria": [
+      "https://images.bonninsanso.com/9/1/propiedades_fotos_734451_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/7/5/propiedades_fotos_734452_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/0/2/propiedades_fotos_734453_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/1/6/propiedades_fotos_734456_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/2/2/propiedades_fotos_734455_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/a/4/propiedades_fotos_734454_w1200_h900_wm.jpg"
+    ],
+    "fecha_scraping": "2026-12-02T17:07:17.225865",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "93945",
+    "titulo": "Apartamento un primera planta en Addaya, Menorca",
+    "ubicacion": "Es Mercadal; Addaia",
+    "precio": 290000,
+    "metros": 51,
+    "metros_parcela": null,
+    "habitaciones": 2,
+    "banos": 1,
+    "tipo": "Apartamento",
+    "estado": "",
+    "piscina": true,
+    "garaje": false,
+    "ascensor": false,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.bonninsanso.com/es/compra/apartamento-un-primera-planta-en-addaya-menorca/93945/",
+    "inmobiliaria": "Bonnin Sanso",
+    "imagen_destacada": "https://images.bonninsanso.com/3/c/propiedades_fotos_737262_w1200_h900_wm.jpg",
+    "galeria": [
+      "https://images.bonninsanso.com/3/c/propiedades_fotos_737262_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/6/d/propiedades_fotos_737265_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/7/d/propiedades_fotos_737264_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/1/3/propiedades_fotos_737258_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/c/c/propiedades_fotos_737272_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/4/5/propiedades_fotos_737273_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/5/b/propiedades_fotos_737266_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/7/e/propiedades_fotos_737268_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/e/f/propiedades_fotos_737279_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/1/1/propiedades_fotos_737278_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/9/4/propiedades_fotos_737277_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/1/b/propiedades_fotos_737276_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/e/d/propiedades_fotos_737275_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/d/e/propiedades_fotos_737274_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/f/7/propiedades_fotos_737270_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/0/7/propiedades_fotos_737261_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/0/2/propiedades_fotos_737280_w1200_h900_wm.jpg"
+    ],
+    "fecha_scraping": "2026-12-02T17:07:18.578288",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "93960",
+    "titulo": "Una Impresionante Casa De Pueblo Reformada En Mahón, Menorca",
+    "ubicacion": "Maó",
+    "precio": 1975000,
+    "metros": null,
+    "metros_parcela": null,
+    "habitaciones": 4,
+    "banos": 4,
+    "tipo": "Casa",
+    "estado": "",
+    "piscina": true,
+    "garaje": false,
+    "ascensor": false,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.bonninsanso.com/es/compra/una-impresionante-casa-de-pueblo-reformada-en-mahon-menorca/93960/",
+    "inmobiliaria": "Bonnin Sanso",
+    "imagen_destacada": "https://images.bonninsanso.com/7/f/propiedades_fotos_737409_w1200_h900_wm.jpg",
+    "galeria": [
+      "https://images.bonninsanso.com/7/f/propiedades_fotos_737409_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/1/8/propiedades_fotos_737412_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/3/d/propiedades_fotos_737411_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/5/f/propiedades_fotos_737415_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/5/a/propiedades_fotos_737417_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/3/0/propiedades_fotos_737414_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/b/7/propiedades_fotos_737420_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/1/a/propiedades_fotos_737419_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/1/6/propiedades_fotos_737405_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/1/2/propiedades_fotos_737403_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/8/4/propiedades_fotos_737451_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/0/6/propiedades_fotos_737449_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/0/3/propiedades_fotos_737452_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/0/e/propiedades_fotos_737448_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/e/b/propiedades_fotos_737447_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/b/e/propiedades_fotos_737445_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/5/4/propiedades_fotos_737425_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/0/a/propiedades_fotos_737443_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/c/3/propiedades_fotos_737444_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/d/4/propiedades_fotos_737442_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/a/7/propiedades_fotos_737441_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/8/f/propiedades_fotos_737440_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/3/2/propiedades_fotos_737439_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/1/b/propiedades_fotos_737437_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/5/8/propiedades_fotos_737402_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/7/8/propiedades_fotos_737422_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/5/6/propiedades_fotos_737436_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/d/4/propiedades_fotos_737434_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/3/2/propiedades_fotos_737433_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/6/2/propiedades_fotos_737432_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/c/6/propiedades_fotos_737431_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/c/4/propiedades_fotos_737430_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/8/0/propiedades_fotos_737429_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/1/d/propiedades_fotos_737428_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/5/9/propiedades_fotos_737421_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/1/f/propiedades_fotos_737426_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/c/b/propiedades_fotos_737423_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/d/2/propiedades_fotos_737424_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/f/5/propiedades_fotos_737401_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/4/f/propiedades_fotos_737413_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/0/b/propiedades_fotos_737410_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/2/d/propiedades_fotos_737406_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/7/7/propiedades_fotos_737407_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/9/5/propiedades_fotos_737408_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/e/2/propiedades_fotos_737400_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/c/8/propiedades_fotos_737453_w1200_h900_wm.jpg"
+    ],
+    "fecha_scraping": "2026-12-02T17:07:19.997085",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "94005",
+    "titulo": "Bonito duplex en el centro de Mahon, Menorca",
+    "ubicacion": "Maó",
+    "precio": 490000,
+    "metros": 164,
+    "metros_parcela": null,
+    "habitaciones": 3,
+    "banos": 2,
+    "tipo": null,
+    "estado": "",
+    "piscina": false,
+    "garaje": true,
+    "ascensor": false,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.bonninsanso.com/es/compra/bonito-duplex-en-el-centro-de-mahon-menorca/94005/",
+    "inmobiliaria": "Bonnin Sanso",
+    "imagen_destacada": "https://images.bonninsanso.com/2/5/propiedades_fotos_737515_w1200_h900_wm.jpg",
+    "galeria": [
+      "https://images.bonninsanso.com/2/5/propiedades_fotos_737515_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/7/e/propiedades_fotos_737517_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/b/6/propiedades_fotos_737513_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/7/0/propiedades_fotos_737512_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/a/1/propiedades_fotos_737510_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/e/e/propiedades_fotos_737514_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/2/e/propiedades_fotos_737520_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/5/d/propiedades_fotos_737529_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/c/b/propiedades_fotos_737531_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/d/1/propiedades_fotos_737532_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/8/7/propiedades_fotos_737528_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/f/9/propiedades_fotos_737534_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/7/8/propiedades_fotos_737536_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/6/6/propiedades_fotos_737537_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/c/2/propiedades_fotos_737538_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/8/e/propiedades_fotos_737521_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/9/c/propiedades_fotos_737522_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/9/7/propiedades_fotos_737523_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/9/4/propiedades_fotos_737524_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/e/f/propiedades_fotos_737539_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/2/3/propiedades_fotos_737540_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/9/2/propiedades_fotos_737541_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/0/2/propiedades_fotos_737542_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/0/0/propiedades_fotos_737543_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/9/8/propiedades_fotos_737544_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/4/6/propiedades_fotos_737545_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/0/9/propiedades_fotos_737546_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/6/6/propiedades_fotos_737547_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/8/4/propiedades_fotos_737548_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/1/0/propiedades_fotos_737550_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/d/2/propiedades_fotos_737508_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/c/4/propiedades_fotos_737505_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/7/9/propiedades_fotos_737506_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/2/4/propiedades_fotos_737507_w1200_h900_wm.jpg"
+    ],
+    "fecha_scraping": "2026-12-02T17:07:21.365980",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "8389",
+    "titulo": "APARTAMENTO CON VISTAS AL MAR",
+    "ubicacion": "Es Mercadal",
+    "precio": 285000,
+    "metros": 43,
+    "metros_parcela": null,
+    "habitaciones": 2,
+    "banos": 1,
+    "tipo": "Apartamento",
+    "estado": "EXCLUSIVA",
+    "piscina": true,
+    "garaje": true,
+    "ascensor": true,
+    "vistas_mar": true,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.enprimeralinea.immo/apartamento-en-es-mercadal-con-vistas-es1800995.html",
+    "inmobiliaria": "En Primera Linea",
+    "imagen_destacada": "https://storage.googleapis.com/static.inmoweb.es/clients/2653/property/1800995/image/15_vistas_desde_la_terraza.jpg?v=20261130113438170",
+    "galeria": [
+      "https://storage.googleapis.com/static.inmoweb.es/clients/2653/property/1800995/image/15_vistas_desde_la_terraza.jpg?v=20261130113438170",
+      "https://storage.googleapis.com/static.inmoweb.es/clients/2653/property/1800995/image/thumb/585_335/15_vistas_desde_la_terraza.jpg?20261130113438170"
+    ],
+    "fecha_scraping": "2026-12-02T17:08:47.520030",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "203-309820",
+    "titulo": "CASAS DE NUEVA CONSTRUCCIÓN",
+    "ubicacion": "Ciutadella",
+    "precio": 820000,
+    "metros": 2,
+    "metros_parcela": null,
+    "habitaciones": 4,
+    "banos": 3,
+    "tipo": "Casa",
+    "estado": null,
+    "piscina": true,
+    "garaje": false,
+    "ascensor": true,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.fincasseminari.com/propiedad-venta.php?id=1778",
+    "inmobiliaria": "Fincas Seminari",
+    "imagen_destacada": "https://www.fincasseminari.com/panel/inmuebles/1778/img/01",
+    "galeria": [
+      "https://www.fincasseminari.com/panel/inmuebles/1778/img/01",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/img/02",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/img/03",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/img/04",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/img/05",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/img/06",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/img/07",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/img/08",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/img/09",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/img/10",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/img/11",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/img/12",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/img/13",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/img/14",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/img/15",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/img/16",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/img/17",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/img/18",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/img/19",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/img/20",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/img/21",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/img/22",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/img/23",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/med/01",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/med/02",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/med/03",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/med/04",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/med/05",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/med/06",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/med/07",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/med/08",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/med/09",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/med/10",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/med/11",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/med/12",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/med/13",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/med/14",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/med/15",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/med/16",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/med/17",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/med/18",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/med/19",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/med/20",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/med/21",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/med/22",
+      "https://www.fincasseminari.com/panel/inmuebles/1778/med/23"
+    ],
+    "fecha_scraping": "2026-12-02T17:12:20.385453",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "E50",
+    "titulo": "Venta de garaje en Ciutadella de Menorca de 20m²",
+    "ubicacion": "Ciutadella",
+    "precio": 55000,
+    "metros": 29,
+    "metros_parcela": null,
+    "habitaciones": null,
+    "banos": null,
+    "tipo": "Garaje",
+    "estado": "",
+    "piscina": false,
+    "garaje": true,
+    "ascensor": false,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://fincasmenorquinas.com/inmueble/venta-de-garaje-en-ciutadella-de-menorca-de-20m²-47",
+    "inmobiliaria": "Fincas Menorquinas",
+    "imagen_destacada": "https://0ls15DTh1T.inmocms.com/store/inmuebles/6b0f0fd9a7382_3.jpg",
+    "galeria": [
+      "https://0ls15DTh1T.inmocms.com/store/inmuebles/6b0f0fd9a7382_3.jpg",
+      "https://0ls15DTh1T.inmocms.com/store/inmuebles/6b0f0fda81ca9_1.jpg",
+      "https://0ls15DTh1T.inmocms.com/store/inmuebles/6b0f0fdb5df93_4.jpg",
+      "https://0ls15DTh1T.inmocms.com/store/inmuebles/6b0f0fdc1e62d_2.jpg",
+      "https://0ls15DTh1T.inmocms.com/store/inmuebles/6b0f0fdce9529_Diseno-sin-título.jpg"
+    ],
+    "fecha_scraping": "2026-12-02T17:16:12.417636",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "4961",
+    "titulo": "Chalet en Fornells con terraza y vistas parciales al mar, Menorca",
+    "ubicacion": "Es Mercadal; Es Mercadal; Fornells",
+    "precio": 985000,
+    "metros": 264,
+    "metros_parcela": null,
+    "habitaciones": 4,
+    "banos": 3,
+    "tipo": "Chalet",
+    "estado": "",
+    "piscina": false,
+    "garaje": true,
+    "ascensor": false,
+    "vistas_mar": true,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.ponsmorales.com/es/venta/ref-4961",
+    "inmobiliaria": "Pons Morales",
+    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4961/30735816.jpg",
+    "galeria": [
+      "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4961/30735816.jpg"
+    ],
+    "fecha_scraping": "2026-12-02T17:17:33.832006",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "1061",
+    "titulo": "DOS CHALETS INDEPENDIENTES CON PISCINA Y LICENCIA TURÍSTICA",
+    "ubicacion": "Ciutadella",
+    "precio": 1325000,
+    "metros": 278,
+    "metros_parcela": null,
+    "habitaciones": 6,
+    "banos": 4,
+    "tipo": "Chalet",
+    "estado": "",
+    "piscina": true,
+    "garaje": false,
+    "ascensor": false,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.blancadeolivar.com/es/venta/ref-1061",
+    "inmobiliaria": "Blanca de Olivar",
+    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmobomenorca/Images/1061/30865025-large.jpg",
+    "galeria": [
+      "https://media.mobiliagestion.es/Portals/inmobomenorca/Images/1061/30865025-large.jpg"
+    ],
+    "fecha_scraping": "2026-12-02T17:17:38.449038",
     "fecha_ultima_actualizacion": null
   }
 ]
