@@ -28249,18 +28249,18 @@
     "referencia": "4486",
     "titulo": "Acogedora planta baja con patio",
     "ubicacion": "Ciutadella",
-    "precio": 298800,
+    "precio": 307500,
     "metros": 48,
     "metros_parcela": null,
     "habitaciones": 2,
     "banos": 1,
     "tipo": "Piso",
-    "estado": "ELIMINADO_WEB",
+    "estado": "EXCLUSIVA",
     "piscina": false,
     "garaje": false,
     "ascensor": true,
     "vistas_mar": false,
-    "vendido": true,
+    "vendido": false,
     "alquiler": false,
     "url_detalle": "https://inmobiliariapalau.com/propiedad/ref-4486-acogedora-planta-baja-con-patio-en-ciutadella/",
     "inmobiliaria": "Inmobiliaria Palau",
@@ -28289,20 +28289,19 @@
       "https://inmobiliariapalau.com/wp-content/uploads/2026/03/IMG_3555-1024x768.jpeg",
       "https://inmobiliariapalau.com/wp-content/uploads/2026/03/Ref.-4486-IA-9-1024x768.jpeg",
       "https://inmobiliariapalau.com/wp-content/uploads/2024/02/twitter_X.png",
+      "https://inmobiliariapalau.com/wp-content/uploads/2026/11/Ref-4530-Fotografias-IA-13.jpg",
+      "https://inmobiliariapalau.com/wp-content/uploads/2026/11/plano_4531-scaled.png",
+      "https://inmobiliariapalau.com/wp-content/uploads/2026/11/IMG_7729.jpeg",
+      "https://inmobiliariapalau.com/wp-content/uploads/2026/11/Gemini_Generated_Image_scmwmwscmwmwscmw.png",
+      "https://inmobiliariapalau.com/wp-content/uploads/2026/11/Ref.-4494-Fotografias-19.jpeg",
+      "https://inmobiliariapalau.com/wp-content/uploads/2026/11/Ref_4528_Foto_02.jpg",
+      "https://inmobiliariapalau.com/wp-content/uploads/2026/11/Ref_4527_Fotografias_IA_1.jpg",
       "https://inmobiliariapalau.com/wp-content/uploads/2026/10/Ref_4524_04.jpg",
       "https://inmobiliariapalau.com/wp-content/uploads/2026/10/WhatsApp-Image-2026-03-18-at-11.55.02.jpeg",
-      "https://inmobiliariapalau.com/wp-content/uploads/2026/10/IMG_4634.jpeg",
-      "https://inmobiliariapalau.com/wp-content/uploads/2026/10/cbe48674-0004288618.jpg",
-      "https://inmobiliariapalau.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-22-at-19.08.44.jpeg",
-      "https://inmobiliariapalau.com/wp-content/uploads/2026/09/IMG_2691.jpeg",
-      "https://inmobiliariapalau.com/wp-content/uploads/2026/09/Ref.-4518-19.jpeg",
-      "https://inmobiliariapalau.com/wp-content/uploads/2026/09/IMG_3580.jpg",
-      "https://inmobiliariapalau.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-06-16-at-10.14.01-1.jpeg",
-      "https://inmobiliariapalau.com/wp-content/uploads/2026/09/IMG_4798.jpeg"
+      "https://inmobiliariapalau.com/wp-content/uploads/2026/10/IMG_4634.jpeg"
     ],
     "fecha_scraping": "2026-04-19T22:05:56.644234",
-    "fecha_ultima_actualizacion": "2026-10-31T00:36:53.934510",
-    "fecha_eliminacion": "2026-11-03T02:55:35.222863"
+    "fecha_ultima_actualizacion": "2026-12-04T10:40:47.472070"
   },
   {
     "referencia": "4305",
@@ -50903,7 +50902,7 @@
     "titulo": "Descubre el sueño de vivir frente al mar en este espectacular chalet en primera línea en Cala Rata, San Antonio, Menorca",
     "ubicacion": "Maó; Port",
     "precio": 2895000,
-    "metros": 110,
+    "metros": 203,
     "metros_parcela": 412,
     "habitaciones": 3,
     "banos": 3,
@@ -50969,7 +50968,7 @@
       "https://images.bonninsanso.com/c/4/propiedades_fotos_679805_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-04-19T22:23:47.778877",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": "2026-12-04T10:42:58.413634"
   },
   {
     "referencia": "36449",
@@ -52627,8 +52626,8 @@
     "titulo": "Encantadora Vivienda en Primera Línea de Mar en Ses Tanques. Menorca",
     "ubicacion": "Maó",
     "precio": 1450000,
-    "metros": 170,
-    "metros_parcela": 170,
+    "metros": 378,
+    "metros_parcela": 242,
     "habitaciones": 6,
     "banos": 6,
     "tipo": "Casa",
@@ -52695,7 +52694,7 @@
       "https://images.bonninsanso.com/7/f/propiedades_fotos_656384_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-04-19T22:24:55.215062",
-    "fecha_ultima_actualizacion": "2026-10-29T12:16:52.491616"
+    "fecha_ultima_actualizacion": "2026-12-04T10:43:35.076114"
   },
   {
     "referencia": "91897",
@@ -60541,7 +60540,7 @@
     "ubicacion": "Es Mercadal; Addaia",
     "precio": 159000,
     "metros": null,
-    "metros_parcela": 595,
+    "metros_parcela": 623,
     "habitaciones": null,
     "banos": null,
     "tipo": "Solar",
@@ -60562,7 +60561,7 @@
       "https://images.bonninsanso.com/1/a/propiedades_fotos_702267_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-04-19T22:31:06.992819",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": "2026-12-04T10:45:39.907058"
   },
   {
     "referencia": "92819",
@@ -61596,18 +61595,18 @@
     "referencia": "36923",
     "titulo": "Chalet duplex en 1ª linea de Cala Moli, Mercadal, Menorca",
     "ubicacion": "Es Mercadal; Addaia",
-    "precio": 525000,
+    "precio": null,
     "metros": 108,
     "metros_parcela": null,
     "habitaciones": 2,
     "banos": 2,
     "tipo": "Chalet",
-    "estado": "",
+    "estado": "RESERVADA",
     "piscina": true,
     "garaje": false,
     "ascensor": false,
     "vistas_mar": true,
-    "vendido": false,
+    "vendido": true,
     "alquiler": false,
     "url_detalle": "https://www.bonninsanso.com/es/compra/chalet-duplex-en-1-linea-de-cala-moli-mercadal-menorca/36923/",
     "inmobiliaria": "Bonnin Sanso",
@@ -61648,7 +61647,7 @@
       "https://images.bonninsanso.com/c/3/propiedades_fotos_725010_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-04-19T22:31:54.223631",
-    "fecha_ultima_actualizacion": "2026-10-29T12:19:27.499706"
+    "fecha_ultima_actualizacion": "2026-12-04T10:46:00.273960"
   },
   {
     "referencia": "92891",
@@ -64480,7 +64479,7 @@
     "referencia": "36992",
     "titulo": "Bonito piso en planta baja con parking y trastero en Ciutadella, Menorca",
     "ubicacion": "Ciutadella",
-    "precio": 310000,
+    "precio": 290000,
     "metros": 71,
     "metros_parcela": null,
     "habitaciones": 2,
@@ -64509,7 +64508,7 @@
       "https://images.bonninsanso.com/a/4/propiedades_fotos_729770_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-04-19T22:34:11.480307",
-    "fecha_ultima_actualizacion": "2026-10-29T12:20:10.132568"
+    "fecha_ultima_actualizacion": "2026-12-04T10:46:36.994870"
   },
   {
     "referencia": "93143",
@@ -93742,9 +93741,9 @@
     "alquiler": false,
     "url_detalle": "https://www.ponsmorales.com/es/venta/ref-3701",
     "inmobiliaria": "Pons Morales",
-    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/3701/2584937.jpg",
+    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/3701/30953383.jpg",
     "galeria": [
-      "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/3701/2584937.jpg"
+      "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/3701/30953383.jpg"
     ],
     "fecha_scraping": "2026-04-19T22:59:06.864172",
     "fecha_ultima_actualizacion": "2026-12-03T21:19:22.385653"
@@ -93768,9 +93767,9 @@
     "alquiler": false,
     "url_detalle": "https://www.ponsmorales.com/es/venta/ref-3702",
     "inmobiliaria": "Pons Morales",
-    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/3702/2585255.jpg",
+    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/3702/30952696.jpg",
     "galeria": [
-      "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/3702/2585255.jpg"
+      "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/3702/30952696.jpg"
     ],
     "fecha_scraping": "2026-04-19T22:59:06.864536",
     "fecha_ultima_actualizacion": "2026-12-03T21:19:22.385659"
@@ -95055,9 +95054,9 @@
     "alquiler": false,
     "url_detalle": "https://www.ponsmorales.com/es/venta/ref-4500",
     "inmobiliaria": "Pons Morales",
-    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4500/19793971.jpg",
+    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4500/30951306.jpg",
     "galeria": [
-      "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4500/19793971.jpg"
+      "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4500/30951306.jpg"
     ],
     "fecha_scraping": "2026-04-19T22:59:06.882032",
     "fecha_ultima_actualizacion": "2026-10-29T11:53:59.276087"
@@ -103035,12 +103034,12 @@
     "habitaciones": null,
     "banos": null,
     "tipo": "Casa",
-    "estado": null,
+    "estado": "ELIMINADO_WEB",
     "piscina": false,
     "garaje": false,
     "ascensor": false,
     "vistas_mar": false,
-    "vendido": false,
+    "vendido": true,
     "alquiler": false,
     "url_detalle": "https://www.casasenmenorca.com/inmueble/casa-adosada-en-dalt-sant-joan-en-mahon/22154487",
     "inmobiliaria": "Casas en Menorca",
@@ -103049,7 +103048,8 @@
       "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P26061646/Tphoto/ID4eab8d01-0000-0500-0000-00001497009f.jpg"
     ],
     "fecha_scraping": "2026-04-20T21:59:43.030020",
-    "fecha_ultima_actualizacion": "2026-10-29T11:29:18.827221"
+    "fecha_ultima_actualizacion": "2026-10-29T11:29:18.827221",
+    "fecha_eliminacion": "2026-12-04T10:49:54.500869"
   },
   {
     "referencia": "22138468",
@@ -104410,12 +104410,12 @@
     "habitaciones": null,
     "banos": null,
     "tipo": "Piso",
-    "estado": null,
+    "estado": "ELIMINADO_WEB",
     "piscina": false,
     "garaje": false,
     "ascensor": false,
     "vistas_mar": false,
-    "vendido": false,
+    "vendido": true,
     "alquiler": false,
     "url_detalle": "https://www.casasenmenorca.com/inmueble/primer-piso-alquilado-en-ciutadella/24836413",
     "inmobiliaria": "Casas en Menorca",
@@ -104424,7 +104424,8 @@
       "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P29019464/Tphoto/ID48cdba01-0000-0500-0000-0000180a014c.jpg"
     ],
     "fecha_scraping": "2026-04-20T22:01:39.350695",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": null,
+    "fecha_eliminacion": "2026-12-04T10:49:54.500888"
   },
   {
     "referencia": "21685826",
@@ -106870,12 +106871,12 @@
     "habitaciones": null,
     "banos": null,
     "tipo": "Casa",
-    "estado": null,
+    "estado": "ELIMINADO_WEB",
     "piscina": false,
     "garaje": true,
     "ascensor": false,
     "vistas_mar": false,
-    "vendido": false,
+    "vendido": true,
     "alquiler": false,
     "url_detalle": "https://www.casasenmenorca.com/inmueble/casa-con-garaje-y-gran-patio-en-es-castell/24510720",
     "inmobiliaria": "Casas en Menorca",
@@ -106884,7 +106885,8 @@
       "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P28648564/Tphoto/ID7424b501-0000-0500-0000-000017929984.jpg"
     ],
     "fecha_scraping": "2026-04-20T22:05:04.290942",
-    "fecha_ultima_actualizacion": "2026-10-29T12:25:40.466764"
+    "fecha_ultima_actualizacion": "2026-10-29T12:25:40.466764",
+    "fecha_eliminacion": "2026-12-04T10:49:54.500901"
   },
   {
     "referencia": "24750193",
@@ -117527,7 +117529,7 @@
     "referencia": "2113",
     "titulo": "Exclusivo solar edificable con impresionantes vistas al puerto y entorno natural",
     "ubicacion": null,
-    "precio": 265000,
+    "precio": 275000,
     "metros": null,
     "metros_parcela": 584,
     "habitaciones": null,
@@ -117554,7 +117556,7 @@
       "http://www.fincasfaro.net/watermark/605377/380x380"
     ],
     "fecha_scraping": "2026-05-06T22:03:03.046745",
-    "fecha_ultima_actualizacion": "2026-10-29T12:22:13.547824"
+    "fecha_ultima_actualizacion": "2026-12-04T10:48:36.354387"
   },
   {
     "referencia": "52903",
@@ -139666,7 +139668,7 @@
     "referencia": "26156902",
     "titulo": "Restaurante en primera línea de mar en Menorca",
     "ubicacion": "Es Mercadal; Es Mercadal; Arenal",
-    "precio": 2200000,
+    "precio": 1850000,
     "metros": null,
     "metros_parcela": null,
     "habitaciones": null,
@@ -139686,7 +139688,7 @@
       "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P30530871/Tphoto/ID37ddd101-0000-0500-0000-000019c89da8.jpg"
     ],
     "fecha_scraping": "2026-07-28T22:20:57.372428",
-    "fecha_ultima_actualizacion": "2026-10-30T00:56:11.164627"
+    "fecha_ultima_actualizacion": "2026-12-04T10:52:07.144178"
   },
   {
     "referencia": "26090390",
@@ -140330,12 +140332,12 @@
     "habitaciones": null,
     "banos": null,
     "tipo": "Chalet",
-    "estado": null,
+    "estado": "ELIMINADO_WEB",
     "piscina": true,
     "garaje": false,
     "ascensor": false,
     "vistas_mar": false,
-    "vendido": false,
+    "vendido": true,
     "alquiler": false,
     "url_detalle": "https://www.casasenmenorca.com/inmueble/chalet-de-lujo-con-piscina-bosque-privado-y-mas-de-4000-m-de-parcela-en-binixica/26309464",
     "inmobiliaria": "Casas en Menorca",
@@ -140344,7 +140346,8 @@
       "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P30699761/Tphoto/IDf170d401-0000-0500-0000-000019fc9355.jpg"
     ],
     "fecha_scraping": "2026-07-28T22:26:56.423030",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": null,
+    "fecha_eliminacion": "2026-12-04T10:49:54.500977"
   },
   {
     "referencia": "Ref. 7786",
@@ -145579,12 +145582,12 @@
     "habitaciones": null,
     "banos": null,
     "tipo": "Casa",
-    "estado": null,
+    "estado": "ELIMINADO_WEB",
     "piscina": false,
     "garaje": false,
     "ascensor": false,
     "vistas_mar": false,
-    "vendido": false,
+    "vendido": true,
     "alquiler": false,
     "url_detalle": "https://www.casasenmenorca.com/inmueble/casa-en-planta-baja-con-patio-en-mahon/26408948",
     "inmobiliaria": "Casas en Menorca",
@@ -145593,7 +145596,8 @@
       "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P30811117/Tphoto/IDed23d601-0000-0500-0000-00001a1fce0c.jpg"
     ],
     "fecha_scraping": "2026-08-09T21:39:25.631418",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": null,
+    "fecha_eliminacion": "2026-12-04T10:49:54.500996"
   },
   {
     "referencia": "26409768",
@@ -148846,7 +148850,7 @@
     "referencia": "26470303",
     "titulo": "Piso reformado con estilo y diseño en Mahón",
     "ubicacion": "Maó - Mahón; Maó",
-    "precio": 380000,
+    "precio": 368000,
     "metros": null,
     "metros_parcela": null,
     "habitaciones": null,
@@ -148866,7 +148870,7 @@
       "https://images.egorealestate.com/Z1280x960/OAYES/S5/C10403/P30868278/Tphoto/ID3603d701-0000-0500-0000-00001a3502ee.jpg"
     ],
     "fecha_scraping": "2026-08-21T21:31:34.682445",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": "2026-12-04T10:55:52.820719"
   },
   {
     "referencia": "26470685",
@@ -153131,7 +153135,7 @@
   },
   {
     "referencia": "4808",
-    "titulo": "Local de 80 m² cerca del Paseo Marítimo y Playa Gran – Ciutadella",
+    "titulo": "Local comercial cerca del Paseo Marítimo",
     "ubicacion": "Ciutadella",
     "precio": 195000,
     "metros": 80,
@@ -153153,7 +153157,7 @@
       "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4808/28340903.jpg"
     ],
     "fecha_scraping": "2026-09-15T23:29:59.368894",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": "2026-12-04T10:58:29.969301"
   },
   {
     "referencia": "4974",
@@ -173588,7 +173592,7 @@
     "referencia": "20684586",
     "titulo": "Piso dúplex con ascensor, parking y trastero en Mahón",
     "ubicacion": "Maó - Mahón; Maó",
-    "precio": 583500,
+    "precio": 745000,
     "metros": 210,
     "metros_parcela": null,
     "habitaciones": null,
@@ -173608,7 +173612,7 @@
       "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P24199915/Tphoto/IDeb427101-0000-0500-0000-00001add7bbf.jpg"
     ],
     "fecha_scraping": "2026-11-20T02:11:09.383604",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": "2026-12-04T10:51:42.529310"
   },
   {
     "referencia": "20684651",
@@ -174996,12 +175000,12 @@
     "habitaciones": 1,
     "banos": 1,
     "tipo": "Piso",
-    "estado": "",
+    "estado": "ELIMINADO_WEB",
     "piscina": true,
     "garaje": false,
     "ascensor": true,
     "vistas_mar": false,
-    "vendido": false,
+    "vendido": true,
     "alquiler": false,
     "url_detalle": "https://www.finquestorres.net/es/venta/ref-1745",
     "inmobiliaria": "Finques Torres",
@@ -175010,7 +175014,8 @@
       "https://media.mobiliagestion.es/Portals/inmofinquestorres/Images/1745/30504427-large.jpg"
     ],
     "fecha_scraping": "2026-11-26T03:55:43.067129",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": null,
+    "fecha_eliminacion": "2026-12-04T10:58:25.766185"
   },
   {
     "referencia": "1663",
@@ -175313,7 +175318,7 @@
     "referencia": "5149",
     "titulo": "Apartamento totalmente reformado en venta en Mahón",
     "ubicacion": "Maó",
-    "precio": 330000,
+    "precio": 320000,
     "metros": 94,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -175328,11 +175333,15 @@
     "alquiler": false,
     "url_detalle": "https://menorcasa.com/es/property/fully-reformed-apartment-in-mahon-for-sale/",
     "inmobiliaria": "Menorcasa",
-    "imagen_destacada": "https://menorcasa.com/wp-content/uploads/2026/11/Mahon-19-1.jpg",
+    "imagen_destacada": "https://menorcasa.com/wp-content/uploads/2026/11/Mahon-13-1.jpg",
     "galeria": [
-      "https://menorcasa.com/wp-content/uploads/2026/11/Mahon-19-1.jpg",
       "https://menorcasa.com/wp-content/uploads/2026/11/Mahon-13-1.jpg",
+      "https://menorcasa.com/wp-content/uploads/2026/11/Mahon-19-1.jpg",
       "https://menorcasa.com/wp-content/uploads/2026/11/Mahon-20-1.jpg",
+      "https://menorcasa.com/wp-content/uploads/2026/11/Mahon-12-1.jpg",
+      "https://menorcasa.com/wp-content/uploads/2026/11/Mahon-14-1.jpg",
+      "https://menorcasa.com/wp-content/uploads/2026/11/Mahon-15-1.jpg",
+      "https://menorcasa.com/wp-content/uploads/2026/11/Mahon-16-1.jpg",
       "https://menorcasa.com/wp-content/uploads/2026/11/Mahon-1-1.jpg",
       "https://menorcasa.com/wp-content/uploads/2026/11/Mahon-2-1.jpg",
       "https://menorcasa.com/wp-content/uploads/2026/11/Mahon-3-1.jpg",
@@ -175344,15 +175353,11 @@
       "https://menorcasa.com/wp-content/uploads/2026/11/Mahon-9-1.jpg",
       "https://menorcasa.com/wp-content/uploads/2026/11/Mahon-10-1.jpg",
       "https://menorcasa.com/wp-content/uploads/2026/11/Mahon-11-1.jpg",
-      "https://menorcasa.com/wp-content/uploads/2026/11/Mahon-12-1.jpg",
-      "https://menorcasa.com/wp-content/uploads/2026/11/Mahon-14-1.jpg",
-      "https://menorcasa.com/wp-content/uploads/2026/11/Mahon-15-1.jpg",
-      "https://menorcasa.com/wp-content/uploads/2026/11/Mahon-16-1.jpg",
       "https://menorcasa.com/wp-content/uploads/2026/11/Mahon-17-1.jpg",
       "https://menorcasa.com/wp-content/uploads/2026/11/Mahon-18-1.jpg"
     ],
     "fecha_scraping": "2026-11-27T03:36:31.775761",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": "2026-12-04T10:53:40.829379"
   },
   {
     "referencia": "5148",
@@ -175937,7 +175942,7 @@
     "referencia": "93972",
     "titulo": "Apartamento con vistas al mar y licencia turística, Arenal D'en Castell, Menorca",
     "ubicacion": "Es Mercadal; Arenal",
-    "precio": 289000,
+    "precio": null,
     "metros": 56,
     "metros_parcela": null,
     "habitaciones": 2,
@@ -175975,7 +175980,7 @@
       "https://images.bonninsanso.com/d/0/propiedades_fotos_737299_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-12-01T10:00:19.616644",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": "2026-12-04T10:47:52.121996"
   },
   {
     "referencia": "93981",
@@ -177425,11 +177430,266 @@
     "alquiler": false,
     "url_detalle": "https://www.ponsmorales.com/es/venta/ref-3699",
     "inmobiliaria": "Pons Morales",
-    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/3699/2584764.jpg",
+    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/3699/30952458.jpg",
     "galeria": [
-      "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/3699/2584764.jpg"
+      "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/3699/30952458.jpg"
     ],
     "fecha_scraping": "2026-12-03T21:19:17.256603",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "Ref. 7824",
+    "titulo": "1r piso nuevo a estrenar en pleno centro de Ciutadella",
+    "ubicacion": "Ciutadella",
+    "precio": 336000,
+    "metros": null,
+    "metros_parcela": 84,
+    "habitaciones": 3,
+    "banos": 2,
+    "tipo": "Piso",
+    "estado": null,
+    "piscina": false,
+    "garaje": false,
+    "ascensor": false,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://fincasllongas.com/propiedad/1r-piso-nuevo-a-estrenar-en-pleno-centro-de-ciutadella/",
+    "inmobiliaria": "Fincas Llongas",
+    "imagen_destacada": "https://fincasllongas.com/files/7824-sl--9-800x480.jpg?v=1796372203",
+    "galeria": [
+      "https://fincasllongas.com/files/7824-sl--9-800x480.jpg?v=1796372203",
+      "https://fincasllongas.com/files/7824-sl--4-800x480.jpg?v=1796372135",
+      "https://fincasllongas.com/files/7824-sl--6-800x480.jpg?v=1796372162",
+      "https://fincasllongas.com/files/7824-sl--5-800x480.jpg?v=1796372149",
+      "https://fincasllongas.com/files/7824-sl--7-800x480.jpg?v=1796372175",
+      "https://fincasllongas.com/files/7824-sl--8-800x480.jpg?v=1796372190",
+      "https://fincasllongas.com/files/7824-sl--2-800x480.jpg?v=1796372107",
+      "https://fincasllongas.com/files/7824-sl--1-800x480.jpg?v=1796372093",
+      "https://fincasllongas.com/files/7824-sl--3-800x480.jpg?v=1796372119",
+      "https://fincasllongas.com/files/7824-sl--10-800x480.jpg?v=1796372217",
+      "https://fincasllongas.com/files/7824-sl--2-800x480.jpeg?v=1796372093",
+      "https://fincasllongas.com/files/7824-sl--1-800x480.jpeg?v=1796372077",
+      "https://fincasllongas.com/files/7824-sl--11-800x480.jpg?v=1796372231",
+      "https://fincasllongas.com/files/7824-sl--12-800x480.jpg?v=1796372244",
+      "https://fincasllongas.com/files/7824-sl--13-800x480.jpg?v=1796372258",
+      "https://fincasllongas.com/files/7824-sl--14-800x480.jpg?v=1796372272",
+      "https://fincasllongas.com/files/7824-sl--15-800x480.jpg?v=1796372285",
+      "https://fincasllongas.com/files/7824-sl--16-800x480.jpg?v=1796372298",
+      "https://fincasllongas.com/files/7824-sl--17-800x480.jpg?v=1796372312",
+      "https://fincasllongas.com/files/7824-sl--18-800x480.jpg?v=1796372325",
+      "https://fincasllongas.com/files/7824-sl--19-800x480.jpg?v=1796372338",
+      "https://fincasllongas.com/files/7824-sl--20-800x480.jpg?v=1796372352"
+    ],
+    "fecha_scraping": "2026-12-04T10:35:53.767455",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "5023",
+    "titulo": "1r PISO EN CIUTADELLA",
+    "ubicacion": "Ciutadella",
+    "precio": 210000,
+    "metros": 41,
+    "metros_parcela": null,
+    "habitaciones": 1,
+    "banos": 1,
+    "tipo": "Piso",
+    "estado": "¡EXCLUSIVA!",
+    "piscina": false,
+    "garaje": false,
+    "ascensor": false,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.inmobiliariaartrutx.com/detalles-propiedad.php?id_p=4561",
+    "inmobiliaria": "Inmobiliaria Artrutx",
+    "imagen_destacada": "https://www.inmobiliariaartrutx.com/noimagen.png",
+    "galeria": [
+      "https://www.inmobiliariaartrutx.com/noimagen.png"
+    ],
+    "fecha_scraping": "2026-12-04T10:37:47.981093",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "27062253",
+    "titulo": "Casa reformada con terraza en Alaior",
+    "ubicacion": "Alaior",
+    "precio": 323000,
+    "metros": null,
+    "metros_parcela": null,
+    "habitaciones": null,
+    "banos": null,
+    "tipo": "Casa",
+    "estado": null,
+    "piscina": false,
+    "garaje": false,
+    "ascensor": false,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.casasenmenorca.com/inmueble/casa-reformada-con-terraza-en-alaior/27062253",
+    "inmobiliaria": "Casas en Menorca",
+    "imagen_destacada": "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31514042/Tphoto/IDbadde001-0000-0500-0000-00001afceb4e.jpg",
+    "galeria": [
+      "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31514042/Tphoto/IDbadde001-0000-0500-0000-00001afceb4e.jpg"
+    ],
+    "fecha_scraping": "2026-12-04T10:52:01.654226",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "27062518",
+    "titulo": "Casa con jardín en Alaior",
+    "ubicacion": "Alaior",
+    "precio": 280000,
+    "metros": 60,
+    "metros_parcela": null,
+    "habitaciones": null,
+    "banos": null,
+    "tipo": "Casa",
+    "estado": null,
+    "piscina": false,
+    "garaje": false,
+    "ascensor": false,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.casasenmenorca.com/inmueble/casa-con-jardin-en-alaior/27062518",
+    "inmobiliaria": "Casas en Menorca",
+    "imagen_destacada": "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31514359/Tphoto/IDf7dee001-0000-0500-0000-00001afd084b.jpg",
+    "galeria": [
+      "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31514359/Tphoto/IDf7dee001-0000-0500-0000-00001afd084b.jpg"
+    ],
+    "fecha_scraping": "2026-12-04T10:52:02.992602",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "27129379",
+    "titulo": "Amplio primer piso en Ciutadella",
+    "ubicacion": "Ciutadella",
+    "precio": 350000,
+    "metros": 100,
+    "metros_parcela": null,
+    "habitaciones": null,
+    "banos": null,
+    "tipo": "Piso",
+    "estado": null,
+    "piscina": false,
+    "garaje": false,
+    "ascensor": false,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.casasenmenorca.com/inmueble/amplio-primer-piso-en-ciutadella/27129379",
+    "inmobiliaria": "Casas en Menorca",
+    "imagen_destacada": "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31582136/Tphoto/IDb8e7e101-0000-0500-0000-00001b1456da.jpg",
+    "galeria": [
+      "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31582136/Tphoto/IDb8e7e101-0000-0500-0000-00001b1456da.jpg"
+    ],
+    "fecha_scraping": "2026-12-04T10:52:04.394713",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "27043218",
+    "titulo": "Apartamento en planta baja con piscina en Santa Ana",
+    "ubicacion": "Es Castell; Santa Ana Y Sol Del Este",
+    "precio": 295000,
+    "metros": null,
+    "metros_parcela": null,
+    "habitaciones": null,
+    "banos": null,
+    "tipo": "Apartamento",
+    "estado": null,
+    "piscina": true,
+    "garaje": false,
+    "ascensor": false,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.casasenmenorca.com/inmueble/apartamento-en-planta-baja-con-piscina-en-santa-ana/27043218",
+    "inmobiliaria": "Casas en Menorca",
+    "imagen_destacada": "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31493363/Tphoto/IDf38ce001-0000-0500-0000-00001af655f6.jpg",
+    "galeria": [
+      "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31493363/Tphoto/IDf38ce001-0000-0500-0000-00001af655f6.jpg"
+    ],
+    "fecha_scraping": "2026-12-04T10:52:11.200272",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "27131707",
+    "titulo": "Piso ático con gran terraza en Ciutadella",
+    "ubicacion": "Ciutadella",
+    "precio": 714000,
+    "metros": 100,
+    "metros_parcela": null,
+    "habitaciones": null,
+    "banos": null,
+    "tipo": "Piso",
+    "estado": null,
+    "piscina": false,
+    "garaje": false,
+    "ascensor": false,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.casasenmenorca.com/inmueble/piso-atico-con-gran-terraza-en-ciutadella/27131707",
+    "inmobiliaria": "Casas en Menorca",
+    "imagen_destacada": "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31584540/Tphoto/ID1cf1e101-0000-0500-0000-00001b14db59.jpg",
+    "galeria": [
+      "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31584540/Tphoto/ID1cf1e101-0000-0500-0000-00001b14db59.jpg"
+    ],
+    "fecha_scraping": "2026-12-04T10:52:13.915784",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "27132527",
+    "titulo": "Chalet con licencia en Coves Noves",
+    "ubicacion": "Es Mercadal; Es Mercadal; Coves noves",
+    "precio": 675000,
+    "metros": 29,
+    "metros_parcela": null,
+    "habitaciones": null,
+    "banos": null,
+    "tipo": "Chalet",
+    "estado": null,
+    "piscina": false,
+    "garaje": false,
+    "ascensor": false,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.casasenmenorca.com/inmueble/chalet-con-licencia-en-coves-noves/27132527",
+    "inmobiliaria": "Casas en Menorca",
+    "imagen_destacada": "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31585433/Tphoto/ID99f4e101-0000-0500-0000-00001b151b4a.jpg",
+    "galeria": [
+      "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31585433/Tphoto/ID99f4e101-0000-0500-0000-00001b151b4a.jpg"
+    ],
+    "fecha_scraping": "2026-12-04T10:52:15.258848",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "27150942",
+    "titulo": "Casa de campo con piscina en La Argentina",
+    "ubicacion": "Alaior",
+    "precio": 980000,
+    "metros": 3000,
+    "metros_parcela": null,
+    "habitaciones": null,
+    "banos": null,
+    "tipo": "Casa",
+    "estado": null,
+    "piscina": true,
+    "garaje": false,
+    "ascensor": false,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.casasenmenorca.com/inmueble/casa-de-campo-con-piscina-en-la-argentina/27150942",
+    "inmobiliaria": "Casas en Menorca",
+    "imagen_destacada": "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31604770/Tphoto/ID2240e201-0000-0500-0000-00001b1b0f2e.jpg",
+    "galeria": [
+      "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31604770/Tphoto/ID2240e201-0000-0500-0000-00001b1b0f2e.jpg"
+    ],
+    "fecha_scraping": "2026-12-04T10:52:16.639320",
     "fecha_ultima_actualizacion": null
   }
 ]
