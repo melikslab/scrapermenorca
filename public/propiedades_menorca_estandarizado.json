@@ -40424,14 +40424,14 @@
   },
   {
     "referencia": "1628",
-    "titulo": "Solar en Coves Noves",
+    "titulo": "Gran parcela con vistas al mar y potencial para 3 chalets en Coves Noves",
     "ubicacion": "Es Mercadal",
     "precio": 417000,
     "metros": null,
     "metros_parcela": 3261,
     "habitaciones": null,
     "banos": null,
-    "tipo": "Solar",
+    "tipo": "Chalet",
     "estado": null,
     "piscina": false,
     "garaje": false,
@@ -40446,7 +40446,7 @@
       "http://www.fincasfaro.net/watermark/562787/1600x1600"
     ],
     "fecha_scraping": "2026-04-19T22:43:37.900156",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": "2026-12-06T02:22:27.850889"
   },
   {
     "referencia": "1131",
@@ -65147,7 +65147,7 @@
     "referencia": "52904",
     "titulo": "Planta baja",
     "ubicacion": "Ciutadella",
-    "precio": 310000,
+    "precio": 290000,
     "metros": 84,
     "metros_parcela": null,
     "habitaciones": 2,
@@ -65187,7 +65187,7 @@
       "https://zenhousecredit.com/img/calcular.jpg"
     ],
     "fecha_scraping": "2026-05-11T22:13:20.876444",
-    "fecha_ultima_actualizacion": "2026-10-30T00:55:26.150034"
+    "fecha_ultima_actualizacion": "2026-12-06T02:22:45.257084"
   },
   {
     "referencia": "Ref. 7750",
@@ -76990,7 +76990,7 @@
     "referencia": "26254831",
     "titulo": "Casa de campo con piscina en Serra Morena",
     "ubicacion": "Maó - Mahón; Es Grau - Serra Morena",
-    "precio": 1150000,
+    "precio": 1050000,
     "metros": 10000,
     "metros_parcela": null,
     "habitaciones": null,
@@ -77010,7 +77010,7 @@
       "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P30640642/Tphoto/ID028ad301-0000-0500-0000-000019ea9201.jpg"
     ],
     "fecha_scraping": "2026-07-28T22:23:55.105233",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": "2026-12-06T02:25:39.735877"
   },
   {
     "referencia": "26286682",
@@ -79623,7 +79623,7 @@
     "referencia": "93691",
     "titulo": "MARÉS SON PARC. Un refugio único al que volver. Menorca",
     "ubicacion": "Es Mercadal; Son Parc",
-    "precio": null,
+    "precio": 1200000,
     "metros": 190,
     "metros_parcela": 666,
     "habitaciones": 4,
@@ -79660,7 +79660,6 @@
       "https://images.bonninsanso.com/6/3/promociones_fotos_1894_w1200_h900_wm.jpg",
       "https://images.bonninsanso.com/3/c/promociones_fotos_1904_w1200_h900_wm.jpg",
       "https://images.bonninsanso.com/b/3/promociones_fotos_1895_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/8/7/promociones_fotos_1915_w1200_h900_wm.jpg",
       "https://images.bonninsanso.com/6/d/promociones_fotos_1896_w1200_h900_wm.jpg",
       "https://images.bonninsanso.com/1/1/promociones_fotos_1905_w1200_h900_wm.jpg",
       "https://images.bonninsanso.com/b/4/promociones_fotos_1916_w1200_h900_wm.jpg",
@@ -79679,7 +79678,7 @@
       "https://images.bonninsanso.com/d/5/propiedades_fotos_728012_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-07-31T22:10:55.462667",
-    "fecha_ultima_actualizacion": "2026-10-29T11:16:05.498228"
+    "fecha_ultima_actualizacion": "2026-12-06T02:20:52.246685"
   },
   {
     "referencia": "26343326",
@@ -83412,7 +83411,7 @@
     "referencia": "2142",
     "titulo": "Piso de 3 dormitorios, listo para entrar a vivir y en edificio con ascensor",
     "ubicacion": "Maó",
-    "precio": 380000,
+    "precio": 368000,
     "metros": 140,
     "metros_parcela": null,
     "habitaciones": 4,
@@ -83450,22 +83449,22 @@
       "http://www.fincasfaro.net/watermark/610109/380x380",
       "http://www.fincasfaro.net/watermark/610110/380x380",
       "http://www.fincasfaro.net/watermark/610111/380x380",
-      "http://www.fincasfaro.net/watermark/610112/380x380",
       "http://www.fincasfaro.net/watermark/610113/380x380",
+      "http://www.fincasfaro.net/watermark/610112/380x380",
       "http://www.fincasfaro.net/watermark/610114/380x380",
       "http://www.fincasfaro.net/watermark/610115/380x380",
       "http://www.fincasfaro.net/watermark/610116/380x380",
       "http://www.fincasfaro.net/watermark/610117/380x380",
-      "http://www.fincasfaro.net/watermark/610118/380x380",
+      "http://www.fincasfaro.net/watermark/613723/380x380",
       "http://www.fincasfaro.net/watermark/610119/380x380",
       "http://www.fincasfaro.net/watermark/610120/380x380",
       "http://www.fincasfaro.net/watermark/610121/380x380",
       "http://www.fincasfaro.net/watermark/613502/380x380",
-      "http://www.fincasfaro.net/watermark/606468/600x600",
+      "http://www.fincasfaro.net/watermark/614125/600x600",
       "http://www.fincasfaro.net/watermark/608190/600x600"
     ],
     "fecha_scraping": "2026-09-02T23:12:51.666179",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": "2026-12-06T02:22:32.226165"
   },
   {
     "referencia": "26530556",
@@ -88296,41 +88295,6 @@
     ],
     "fecha_scraping": "2026-10-09T01:07:50.117107",
     "fecha_ultima_actualizacion": "2026-11-29T02:09:53.925693"
-  },
-  {
-    "referencia": "208-082125",
-    "titulo": "Local-loft en Ciutadella",
-    "ubicacion": "Ciutadella",
-    "precio": 125000,
-    "metros": 2,
-    "metros_parcela": null,
-    "habitaciones": null,
-    "banos": null,
-    "tipo": "Local",
-    "estado": null,
-    "piscina": false,
-    "garaje": false,
-    "ascensor": false,
-    "vistas_mar": false,
-    "vendido": false,
-    "alquiler": false,
-    "url_detalle": "https://www.fincasseminari.com/propiedad-venta.php?id=1770",
-    "inmobiliaria": "Fincas Seminari",
-    "imagen_destacada": "https://www.fincasseminari.com/panel/inmuebles/1770/img/0.1",
-    "galeria": [
-      "https://www.fincasseminari.com/panel/inmuebles/1770/img/0.1",
-      "https://www.fincasseminari.com/panel/inmuebles/1770/img/0.2",
-      "https://www.fincasseminari.com/panel/inmuebles/1770/img/04",
-      "https://www.fincasseminari.com/panel/inmuebles/1770/img/05",
-      "https://www.fincasseminari.com/panel/inmuebles/1770/img/06",
-      "https://www.fincasseminari.com/panel/inmuebles/1770/med/0.1",
-      "https://www.fincasseminari.com/panel/inmuebles/1770/med/0.2",
-      "https://www.fincasseminari.com/panel/inmuebles/1770/med/04",
-      "https://www.fincasseminari.com/panel/inmuebles/1770/med/05",
-      "https://www.fincasseminari.com/panel/inmuebles/1770/med/06"
-    ],
-    "fecha_scraping": "2026-10-09T01:07:57.070478",
-    "fecha_ultima_actualizacion": null
   },
   {
     "referencia": "904",
@@ -103997,7 +103961,7 @@
     "titulo": "APARTAMENTO CON VISTAS AL MAR",
     "ubicacion": "Es Mercadal",
     "precio": 285000,
-    "metros": 43,
+    "metros": 56,
     "metros_parcela": null,
     "habitaciones": 2,
     "banos": 1,
@@ -104017,7 +103981,7 @@
       "https://storage.googleapis.com/static.inmoweb.es/clients/2653/property/1800995/image/thumb/585_335/15_vistas_desde_la_terraza.jpg?20261130113438170"
     ],
     "fecha_scraping": "2026-12-02T17:08:47.520030",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": "2026-12-06T02:23:20.280979"
   },
   {
     "referencia": "203-309820",
@@ -105268,6 +105232,32 @@
       "https://storage.googleapis.com/static.inmoweb.es/clients/2653/property/1801606/image/thumb/585_335/608f4e0c-46be-423d-a653-610aef60d74a.png?20261202155032610"
     ],
     "fecha_scraping": "2026-12-05T02:52:06.247956",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "27158189",
+    "titulo": "Piso con ascensor en Mahón",
+    "ubicacion": "Maó - Mahón; Maó",
+    "precio": 285000,
+    "metros": 3,
+    "metros_parcela": null,
+    "habitaciones": null,
+    "banos": null,
+    "tipo": "Piso",
+    "estado": null,
+    "piscina": false,
+    "garaje": false,
+    "ascensor": true,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.casasenmenorca.com/inmueble/piso-con-ascensor-en-mahon/27158189",
+    "inmobiliaria": "Casas en Menorca",
+    "imagen_destacada": "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31613364/Tphoto/IDb461e201-0000-0500-0000-00001b1d5b01.jpg",
+    "galeria": [
+      "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31613364/Tphoto/IDb461e201-0000-0500-0000-00001b1d5b01.jpg"
+    ],
+    "fecha_scraping": "2026-12-06T02:25:44.789846",
     "fecha_ultima_actualizacion": null
   }
 ]
