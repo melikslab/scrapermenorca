@@ -173457,12 +173457,12 @@
     "habitaciones": null,
     "banos": null,
     "tipo": "Ático",
-    "estado": null,
+    "estado": "ELIMINADO_WEB",
     "piscina": false,
     "garaje": false,
     "ascensor": true,
     "vistas_mar": false,
-    "vendido": false,
+    "vendido": true,
     "alquiler": true,
     "url_detalle": "https://inmomenorcacentro.com/propiedad.php?id=1661",
     "inmobiliaria": "Inmo Menorca Centro",
@@ -173478,7 +173478,8 @@
       "https://inmomenorcacentro.com/panel/inmuebles/1661/img/WhatsApp Image 2026-11-19 at 10.05.19.jpeg"
     ],
     "fecha_scraping": "2026-11-20T02:10:29.978516",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": null,
+    "fecha_eliminacion": "2026-12-08T07:04:47.962867"
   },
   {
     "referencia": "36918",
@@ -175722,12 +175723,12 @@
     "habitaciones": 3,
     "banos": 2,
     "tipo": null,
-    "estado": "",
+    "estado": "ELIMINADO_WEB",
     "piscina": false,
     "garaje": false,
     "ascensor": false,
     "vistas_mar": false,
-    "vendido": false,
+    "vendido": true,
     "alquiler": false,
     "url_detalle": "https://www.bonninsanso.com/es/compra/nace-mahon-district-una-obra-nueva-en-mahon-menorca/93622/",
     "inmobiliaria": "Bonnin Sanso",
@@ -175755,7 +175756,8 @@
       "https://images.bonninsanso.com/d/6/propiedades_fotos_736448_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-11-29T02:05:37.271974",
-    "fecha_ultima_actualizacion": "2026-12-02T17:05:54.235438"
+    "fecha_ultima_actualizacion": "2026-12-02T17:05:54.235438",
+    "fecha_eliminacion": "2026-12-08T07:07:11.123651"
   },
   {
     "referencia": "93623",
@@ -175767,12 +175769,12 @@
     "habitaciones": 3,
     "banos": 2,
     "tipo": null,
-    "estado": "",
+    "estado": "ELIMINADO_WEB",
     "piscina": false,
     "garaje": false,
     "ascensor": false,
     "vistas_mar": false,
-    "vendido": false,
+    "vendido": true,
     "alquiler": false,
     "url_detalle": "https://www.bonninsanso.com/es/compra/nace-mahon-district-una-obra-nueva-en-mahon-menorca/93623/",
     "inmobiliaria": "Bonnin Sanso",
@@ -175801,7 +175803,8 @@
       "https://images.bonninsanso.com/d/a/propiedades_fotos_736452_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-11-29T02:05:38.711201",
-    "fecha_ultima_actualizacion": "2026-12-02T17:05:55.637609"
+    "fecha_ultima_actualizacion": "2026-12-02T17:05:55.637609",
+    "fecha_eliminacion": "2026-12-08T07:07:11.123666"
   },
   {
     "referencia": "93748",
@@ -175904,12 +175907,12 @@
     "habitaciones": null,
     "banos": null,
     "tipo": "Casa",
-    "estado": null,
+    "estado": "ELIMINADO_WEB",
     "piscina": false,
     "garaje": true,
     "ascensor": false,
     "vistas_mar": false,
-    "vendido": false,
+    "vendido": true,
     "alquiler": false,
     "url_detalle": "https://inmomenorcacentro.com/propiedad.php?id=1664",
     "inmobiliaria": "Inmo Menorca Centro",
@@ -175940,7 +175943,8 @@
       "https://inmomenorcacentro.com/panel/inmuebles/1664/img/PHOTO-2026-10-13-11-18-21.jpg"
     ],
     "fecha_scraping": "2026-12-01T09:51:23.378458",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": null,
+    "fecha_eliminacion": "2026-12-08T07:04:47.962900"
   },
   {
     "referencia": "93972",
@@ -177498,21 +177502,29 @@
     "habitaciones": 1,
     "banos": 1,
     "tipo": "Piso",
-    "estado": "¡EXCLUSIVA!",
+    "estado": "¡RESERVADO!",
     "piscina": false,
     "garaje": false,
     "ascensor": false,
     "vistas_mar": false,
-    "vendido": false,
+    "vendido": true,
     "alquiler": false,
     "url_detalle": "https://www.inmobiliariaartrutx.com/detalles-propiedad.php?id_p=4561",
     "inmobiliaria": "Inmobiliaria Artrutx",
-    "imagen_destacada": "https://www.inmobiliariaartrutx.com/noimagen.png",
+    "imagen_destacada": "https://www.inmobiliariaartrutx.com/panel/inmuebles/4561/img/01.jpg",
     "galeria": [
-      "https://www.inmobiliariaartrutx.com/noimagen.png"
+      "https://www.inmobiliariaartrutx.com/panel/inmuebles/4561/img/01.jpg",
+      "https://www.inmobiliariaartrutx.com/panel/inmuebles/4561/img/02.jpg",
+      "https://www.inmobiliariaartrutx.com/panel/inmuebles/4561/img/03.jpg",
+      "https://www.inmobiliariaartrutx.com/panel/inmuebles/4561/img/04.jpg",
+      "https://www.inmobiliariaartrutx.com/panel/inmuebles/4561/img/05.jpg",
+      "https://www.inmobiliariaartrutx.com/panel/inmuebles/4561/img/06.jpg",
+      "https://www.inmobiliariaartrutx.com/panel/inmuebles/4561/img/07.jpg",
+      "https://www.inmobiliariaartrutx.com/panel/inmuebles/4561/img/08.jpg",
+      "https://www.inmobiliariaartrutx.com/panel/inmuebles/4561/img/09.jpg"
     ],
     "fecha_scraping": "2026-12-04T10:37:47.981093",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": "2026-12-08T07:04:39.596858"
   },
   {
     "referencia": "27062253",
@@ -177550,12 +177562,12 @@
     "habitaciones": null,
     "banos": null,
     "tipo": "Casa",
-    "estado": null,
+    "estado": "ELIMINADO_WEB",
     "piscina": false,
     "garaje": false,
     "ascensor": false,
     "vistas_mar": false,
-    "vendido": false,
+    "vendido": true,
     "alquiler": false,
     "url_detalle": "https://www.casasenmenorca.com/inmueble/casa-con-jardin-en-alaior/27062518",
     "inmobiliaria": "Casas en Menorca",
@@ -177564,7 +177576,8 @@
       "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31514359/Tphoto/IDf7dee001-0000-0500-0000-00001afd084b.jpg"
     ],
     "fecha_scraping": "2026-12-04T10:52:02.992602",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": null,
+    "fecha_eliminacion": "2026-12-08T07:15:57.630548"
   },
   {
     "referencia": "27129379",
@@ -177859,6 +177872,130 @@
       "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31613364/Tphoto/IDb461e201-0000-0500-0000-00001b1d5b01.jpg"
     ],
     "fecha_scraping": "2026-12-06T02:25:44.789846",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "8390",
+    "titulo": "BUNGALOW CON LICENCIA TURÍSTICA",
+    "ubicacion": "Ciutadella; Calan Bosch",
+    "precio": 360000,
+    "metros": 57,
+    "metros_parcela": 88,
+    "habitaciones": 2,
+    "banos": 1,
+    "tipo": null,
+    "estado": "CON LICENCIA TURÍSTICA",
+    "piscina": true,
+    "garaje": true,
+    "ascensor": true,
+    "vistas_mar": true,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.enprimeralinea.immo/bungalow-en-ciutadella-de-menorca-calan-bosch-con-piscina-es1801606.html",
+    "inmobiliaria": "En Primera Linea",
+    "imagen_destacada": "https://storage.googleapis.com/static.inmoweb.es/clients/2653/property/1801606/image/608f4e0c-46be-423d-a653-610aef60d74a.png?v=20261202155032610",
+    "galeria": [
+      "https://storage.googleapis.com/static.inmoweb.es/clients/2653/property/1801606/image/608f4e0c-46be-423d-a653-610aef60d74a.png?v=20261202155032610",
+      "https://storage.googleapis.com/static.inmoweb.es/clients/2653/property/1801606/image/thumb/585_335/608f4e0c-46be-423d-a653-610aef60d74a.png?20261202155032610"
+    ],
+    "fecha_scraping": "2026-12-08T07:15:35.770524",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "27062518",
+    "titulo": "Casa en planta baja con jardín en Alaior",
+    "ubicacion": "Alaior",
+    "precio": 280000,
+    "metros": 60,
+    "metros_parcela": null,
+    "habitaciones": null,
+    "banos": null,
+    "tipo": "Casa",
+    "estado": null,
+    "piscina": false,
+    "garaje": false,
+    "ascensor": false,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.casasenmenorca.com/inmueble/casa-en-planta-baja-con-jardin-en-alaior/27062518",
+    "inmobiliaria": "Casas en Menorca",
+    "imagen_destacada": "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31514359/Tphoto/IDf7dee001-0000-0500-0000-00001afd084b.jpg",
+    "galeria": [
+      "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31514359/Tphoto/IDf7dee001-0000-0500-0000-00001afd084b.jpg"
+    ],
+    "fecha_scraping": "2026-12-08T07:18:06.095527",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "CA 048",
+    "titulo": "Casa con garaje y patio",
+    "ubicacion": "Ciutadella",
+    "precio": 512000,
+    "metros": 174,
+    "metros_parcela": 85,
+    "habitaciones": 2,
+    "banos": 1,
+    "tipo": "Casa",
+    "estado": "Muy buen estado",
+    "piscina": false,
+    "garaje": true,
+    "ascensor": false,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://inmocampsbosch.com/propiedad.php?id=130",
+    "inmobiliaria": "Inmobiliaria Camps Bosch",
+    "imagen_destacada": "https://inmocampsbosch.com/panel/inmuebles/130/img/2 d d 1.jpg",
+    "galeria": [
+      "https://inmocampsbosch.com/panel/inmuebles/130/img/2 d d 1.jpg",
+      "https://inmocampsbosch.com/panel/inmuebles/130/img/2 d d 3.jpg",
+      "https://inmocampsbosch.com/panel/inmuebles/130/img/2 d m 1.jpg",
+      "https://inmocampsbosch.com/panel/inmuebles/130/img/2 d m 2.jpg",
+      "https://inmocampsbosch.com/panel/inmuebles/130/img/3 aseo 2.jpg",
+      "https://inmocampsbosch.com/panel/inmuebles/130/img/3 baño 2.jpg",
+      "https://inmocampsbosch.com/panel/inmuebles/130/img/3 baño 3.jpg",
+      "https://inmocampsbosch.com/panel/inmuebles/130/img/4 cocina 1.jpg",
+      "https://inmocampsbosch.com/panel/inmuebles/130/img/4 cocina 2.jpg",
+      "https://inmocampsbosch.com/panel/inmuebles/130/img/5 s c 1.jpg",
+      "https://inmocampsbosch.com/panel/inmuebles/130/img/5 s c 3.jpg",
+      "https://inmocampsbosch.com/panel/inmuebles/130/img/5 s c 4.jpg",
+      "https://inmocampsbosch.com/panel/inmuebles/130/img/5 s c 5.jpg",
+      "https://inmocampsbosch.com/panel/inmuebles/130/img/6 barbacoa 1.jpg",
+      "https://inmocampsbosch.com/panel/inmuebles/130/img/6 barbacoa 2.jpg",
+      "https://inmocampsbosch.com/panel/inmuebles/130/img/6 barbacoa 3.jpg",
+      "https://inmocampsbosch.com/panel/inmuebles/130/img/7 garaje 2.jpg",
+      "https://inmocampsbosch.com/panel/inmuebles/130/img/8 terraza 2.jpg",
+      "https://inmocampsbosch.com/panel/inmuebles/130/img/9 patio 1.jpg",
+      "https://inmocampsbosch.com/panel/inmuebles/130/img/9 `patio 3.jpg"
+    ],
+    "fecha_scraping": "2026-12-08T07:18:52.935987",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "914",
+    "titulo": "Espectacular Bajo en venta",
+    "ubicacion": "Ciutadella",
+    "precio": 305000,
+    "metros": 57,
+    "metros_parcela": null,
+    "habitaciones": 2,
+    "banos": 1,
+    "tipo": null,
+    "estado": null,
+    "piscina": false,
+    "garaje": false,
+    "ascensor": false,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.finquesinmofuguet.com/propiedad-v.php?id=914",
+    "inmobiliaria": "Finques Fuguet",
+    "imagen_destacada": "https://www.finquesinmofuguet.com/panel/inmuebles/914/med/1.1.jpg",
+    "galeria": [
+      "https://www.finquesinmofuguet.com/panel/inmuebles/914/med/1.1.jpg"
+    ],
+    "fecha_scraping": "2026-12-08T07:24:40.755968",
     "fecha_ultima_actualizacion": null
   }
 ]
