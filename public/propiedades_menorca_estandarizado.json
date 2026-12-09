@@ -75278,64 +75278,6 @@
     "fecha_ultima_actualizacion": null
   },
   {
-    "referencia": "93167",
-    "titulo": "En exclusiva: Casa adosada , piscina privada y vistas al mar en Punta Prima, Menorca",
-    "ubicacion": "Sant Lluís; Punta Prima",
-    "precio": null,
-    "metros": 118,
-    "metros_parcela": 500,
-    "habitaciones": 3,
-    "banos": 2,
-    "tipo": "Casa",
-    "estado": "",
-    "piscina": true,
-    "garaje": false,
-    "ascensor": false,
-    "vistas_mar": true,
-    "vendido": false,
-    "alquiler": false,
-    "url_detalle": "https://www.bonninsanso.com/es/compra/en-exclusiva-casa-adosada-piscina-privada-y-vistas-al-mar-en-punta-prima-menorca/93167/",
-    "inmobiliaria": "Bonnin Sanso",
-    "imagen_destacada": "https://images.bonninsanso.com/6/0/propiedades_fotos_715294_w1200_h900_wm.jpg",
-    "galeria": [
-      "https://images.bonninsanso.com/6/0/propiedades_fotos_715294_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/4/1/propiedades_fotos_715336_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/f/3/propiedades_fotos_715295_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/a/b/propiedades_fotos_715297_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/2/5/propiedades_fotos_715304_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/3/7/propiedades_fotos_715302_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/4/0/propiedades_fotos_715303_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/2/9/propiedades_fotos_715301_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/7/7/propiedades_fotos_715298_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/6/4/propiedades_fotos_715309_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/2/b/propiedades_fotos_715310_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/7/d/propiedades_fotos_715311_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/5/6/propiedades_fotos_715313_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/8/d/propiedades_fotos_715315_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/4/8/propiedades_fotos_715316_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/3/a/propiedades_fotos_715318_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/2/9/propiedades_fotos_715317_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/7/8/propiedades_fotos_715320_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/7/e/propiedades_fotos_715319_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/5/a/propiedades_fotos_715323_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/5/c/propiedades_fotos_715324_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/c/a/propiedades_fotos_715325_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/6/b/propiedades_fotos_715327_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/c/0/propiedades_fotos_715328_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/a/f/propiedades_fotos_715330_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/0/1/propiedades_fotos_715331_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/3/e/propiedades_fotos_715332_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/3/8/propiedades_fotos_715334_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/f/6/propiedades_fotos_715335_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/f/4/propiedades_fotos_715305_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/f/d/propiedades_fotos_715306_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/4/8/propiedades_fotos_715337_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/1/4/propiedades_fotos_715338_w1200_h900_wm.jpg"
-    ],
-    "fecha_scraping": "2026-07-20T22:06:10.512182",
-    "fecha_ultima_actualizacion": "2026-10-30T00:49:50.386672"
-  },
-  {
     "referencia": "4930",
     "titulo": "Un rincón de la Menorca más auténtica: patrimonio rural con historia en Ciutadella",
     "ubicacion": "Ciutadella",
@@ -98409,7 +98351,7 @@
     "referencia": "93539",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 449000,
+    "precio": 439000,
     "metros": 96,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -98449,7 +98391,7 @@
       "https://images.bonninsanso.com/e/2/propiedades_fotos_736265_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-11-07T00:58:04.621584",
-    "fecha_ultima_actualizacion": "2026-11-29T02:04:48.828294"
+    "fecha_ultima_actualizacion": "2026-12-09T05:34:01.215697"
   },
   {
     "referencia": "93540",
@@ -98502,7 +98444,7 @@
     "referencia": "93543",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 449000,
+    "precio": 439000,
     "metros": 96,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -98542,7 +98484,7 @@
       "https://images.bonninsanso.com/7/1/propiedades_fotos_736286_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-11-07T00:58:08.833959",
-    "fecha_ultima_actualizacion": "2026-11-29T02:04:53.155389"
+    "fecha_ultima_actualizacion": "2026-12-09T05:34:05.393959"
   },
   {
     "referencia": "93545",
@@ -98689,7 +98631,7 @@
     "referencia": "93550",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 454000,
+    "precio": 444000,
     "metros": 96,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -98729,7 +98671,7 @@
       "https://images.bonninsanso.com/b/0/propiedades_fotos_736307_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-11-07T00:58:14.358251",
-    "fecha_ultima_actualizacion": "2026-11-29T02:04:59.041541"
+    "fecha_ultima_actualizacion": "2026-12-09T05:34:11.173732"
   },
   {
     "referencia": "93551",
@@ -98782,7 +98724,7 @@
     "referencia": "93553",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 459000,
+    "precio": 449000,
     "metros": 96,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -98822,7 +98764,7 @@
       "https://images.bonninsanso.com/1/7/propiedades_fotos_736316_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-11-07T00:58:17.216713",
-    "fecha_ultima_actualizacion": "2026-11-29T02:05:02.005603"
+    "fecha_ultima_actualizacion": "2026-12-09T05:34:14.001258"
   },
   {
     "referencia": "93554",
@@ -102895,7 +102837,7 @@
     "referencia": "93619",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 449000,
+    "precio": 431000,
     "metros": 82,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -102935,13 +102877,13 @@
       "https://images.bonninsanso.com/b/4/propiedades_fotos_736442_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-11-29T02:05:32.906963",
-    "fecha_ultima_actualizacion": "2026-12-02T17:05:50.065737"
+    "fecha_ultima_actualizacion": "2026-12-09T05:34:44.380990"
   },
   {
     "referencia": "93620",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 454000,
+    "precio": 433000,
     "metros": 82,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -102980,13 +102922,13 @@
       "https://images.bonninsanso.com/6/f/propiedades_fotos_736445_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-11-29T02:05:34.361807",
-    "fecha_ultima_actualizacion": "2026-12-02T17:05:51.450141"
+    "fecha_ultima_actualizacion": "2026-12-09T05:34:45.778276"
   },
   {
     "referencia": "93621",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 441000,
+    "precio": 421000,
     "metros": 82,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -103022,7 +102964,7 @@
       "https://images.bonninsanso.com/a/d/promociones_fotos_1882_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-11-29T02:05:35.817200",
-    "fecha_ultima_actualizacion": "2026-12-02T17:05:52.863970"
+    "fecha_ultima_actualizacion": "2026-12-09T05:34:47.216835"
   },
   {
     "referencia": "93748",

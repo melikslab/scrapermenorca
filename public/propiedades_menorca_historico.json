@@ -136864,12 +136864,12 @@
     "habitaciones": 3,
     "banos": 2,
     "tipo": "Casa",
-    "estado": "",
+    "estado": "RESERVADA",
     "piscina": true,
     "garaje": false,
     "ascensor": false,
     "vistas_mar": true,
-    "vendido": false,
+    "vendido": true,
     "alquiler": false,
     "url_detalle": "https://www.bonninsanso.com/es/compra/en-exclusiva-casa-adosada-piscina-privada-y-vistas-al-mar-en-punta-prima-menorca/93167/",
     "inmobiliaria": "Bonnin Sanso",
@@ -136910,7 +136910,7 @@
       "https://images.bonninsanso.com/1/4/propiedades_fotos_715338_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-07-20T22:06:10.512182",
-    "fecha_ultima_actualizacion": "2026-10-30T00:49:50.386672"
+    "fecha_ultima_actualizacion": "2026-12-09T05:31:15.665620"
   },
   {
     "referencia": "4930",
@@ -170489,7 +170489,7 @@
     "referencia": "93539",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 449000,
+    "precio": 439000,
     "metros": 96,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -170529,7 +170529,7 @@
       "https://images.bonninsanso.com/e/2/propiedades_fotos_736265_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-11-07T00:58:04.621584",
-    "fecha_ultima_actualizacion": "2026-11-29T02:04:48.828294"
+    "fecha_ultima_actualizacion": "2026-12-09T05:34:01.215697"
   },
   {
     "referencia": "93540",
@@ -170628,7 +170628,7 @@
     "referencia": "93543",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 449000,
+    "precio": 439000,
     "metros": 96,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -170668,7 +170668,7 @@
       "https://images.bonninsanso.com/7/1/propiedades_fotos_736286_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-11-07T00:58:08.833959",
-    "fecha_ultima_actualizacion": "2026-11-29T02:04:53.155389"
+    "fecha_ultima_actualizacion": "2026-12-09T05:34:05.393959"
   },
   {
     "referencia": "93545",
@@ -170815,7 +170815,7 @@
     "referencia": "93550",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 454000,
+    "precio": 444000,
     "metros": 96,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -170855,7 +170855,7 @@
       "https://images.bonninsanso.com/b/0/propiedades_fotos_736307_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-11-07T00:58:14.358251",
-    "fecha_ultima_actualizacion": "2026-11-29T02:04:59.041541"
+    "fecha_ultima_actualizacion": "2026-12-09T05:34:11.173732"
   },
   {
     "referencia": "93551",
@@ -170908,7 +170908,7 @@
     "referencia": "93553",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 459000,
+    "precio": 449000,
     "metros": 96,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -170948,7 +170948,7 @@
       "https://images.bonninsanso.com/1/7/propiedades_fotos_736316_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-11-07T00:58:17.216713",
-    "fecha_ultima_actualizacion": "2026-11-29T02:05:02.005603"
+    "fecha_ultima_actualizacion": "2026-12-09T05:34:14.001258"
   },
   {
     "referencia": "93554",
@@ -175584,7 +175584,7 @@
     "referencia": "93619",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 449000,
+    "precio": 431000,
     "metros": 82,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -175624,13 +175624,13 @@
       "https://images.bonninsanso.com/b/4/propiedades_fotos_736442_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-11-29T02:05:32.906963",
-    "fecha_ultima_actualizacion": "2026-12-02T17:05:50.065737"
+    "fecha_ultima_actualizacion": "2026-12-09T05:34:44.380990"
   },
   {
     "referencia": "93620",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 454000,
+    "precio": 433000,
     "metros": 82,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -175669,13 +175669,13 @@
       "https://images.bonninsanso.com/6/f/propiedades_fotos_736445_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-11-29T02:05:34.361807",
-    "fecha_ultima_actualizacion": "2026-12-02T17:05:51.450141"
+    "fecha_ultima_actualizacion": "2026-12-09T05:34:45.778276"
   },
   {
     "referencia": "93621",
     "titulo": "Nace Mahón District, una obra nueva en Mahón, Menorca",
     "ubicacion": "Maó",
-    "precio": 441000,
+    "precio": 421000,
     "metros": 82,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -175711,7 +175711,7 @@
       "https://images.bonninsanso.com/a/d/promociones_fotos_1882_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-11-29T02:05:35.817200",
-    "fecha_ultima_actualizacion": "2026-12-02T17:05:52.863970"
+    "fecha_ultima_actualizacion": "2026-12-09T05:34:47.216835"
   },
   {
     "referencia": "93622",
