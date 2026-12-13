@@ -93190,7 +93190,7 @@
     "referencia": "E28",
     "titulo": "Venta de chalet en Cap d’Artrutx en Ciutadella de Menorca de 164m2 con 3 dormitorios y 2 baños",
     "ubicacion": "Ciutadella",
-    "precio": 760000,
+    "precio": 750000,
     "metros": 164,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -93205,9 +93205,9 @@
     "alquiler": false,
     "url_detalle": "https://fincasmenorquinas.com/inmueble/venta-de-chalet-en-cap-d’artrutx-en-ciutadella-de-menorca-de-164m2-con-3-dormitorios-y-2-baños-26",
     "inmobiliaria": "Fincas Menorquinas",
-    "imagen_destacada": "https://0ls15DTh1T.inmocms.com/store/inmuebles/6ac6061c8bd38_filtre-(7).jpg",
+    "imagen_destacada": "https://0ls15DTh1T.inmocms.com/store/inmuebles/6ac6062bddda4_filtre-(9).jpg",
     "galeria": [
-      "https://0ls15DTh1T.inmocms.com/store/inmuebles/6ac6061c8bd38_filtre-(7).jpg",
+      "https://0ls15DTh1T.inmocms.com/store/inmuebles/6ac6062bddda4_filtre-(9).jpg",
       "https://0ls15DTh1T.inmocms.com/store/inmuebles/6ac6061d5a7dc_filtre-(8).jpg",
       "https://0ls15DTh1T.inmocms.com/store/inmuebles/6ac6061e08693_filtre-(18).jpg",
       "https://0ls15DTh1T.inmocms.com/store/inmuebles/6ac6061f886dd_filtre-(17).jpg",
@@ -93225,13 +93225,13 @@
       "https://0ls15DTh1T.inmocms.com/store/inmuebles/6ac606284f784_filtre-(21).jpg",
       "https://0ls15DTh1T.inmocms.com/store/inmuebles/6ac6062a344a7_filtre-(5).jpg",
       "https://0ls15DTh1T.inmocms.com/store/inmuebles/6ac6062aeadf4_filtre-(11).jpg",
-      "https://0ls15DTh1T.inmocms.com/store/inmuebles/6ac6062bddda4_filtre-(9).jpg",
       "https://0ls15DTh1T.inmocms.com/store/inmuebles/6ac6062c7a8a0_filtre-(4).jpg",
       "https://0ls15DTh1T.inmocms.com/store/inmuebles/6ac6062d1320d_filtre-(22).jpg",
-      "https://0ls15DTh1T.inmocms.com/store/inmuebles/6ac6062dc3a0d_filtre-(20).jpg"
+      "https://0ls15DTh1T.inmocms.com/store/inmuebles/6ac6062dc3a0d_filtre-(20).jpg",
+      "https://0ls15DTh1T.inmocms.com/store/inmuebles/6ac6061c8bd38_filtre-(7).jpg"
     ],
     "fecha_scraping": "2026-10-29T11:50:17.992839",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": "2026-12-13T09:06:41.910899"
   },
   {
     "referencia": "E25",
