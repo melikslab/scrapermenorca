@@ -178902,5 +178902,32 @@
     ],
     "fecha_scraping": "2026-12-12T11:12:05.696323",
     "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "5030",
+    "titulo": "PLANTA BAJA EN CIUTADELLA",
+    "ubicacion": "Ciutadella",
+    "precio": 223000,
+    "metros": null,
+    "metros_parcela": null,
+    "habitaciones": 1,
+    "banos": 1,
+    "tipo": "Piso",
+    "estado": "",
+    "piscina": false,
+    "garaje": true,
+    "ascensor": true,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.inmobiliariaartrutx.com/detalles-propiedad.php?id_p=4568",
+    "inmobiliaria": "Inmobiliaria Artrutx",
+    "imagen_destacada": "https://www.inmobiliariaartrutx.com/panel/inmuebles/4568/img/01.jpg",
+    "galeria": [
+      "https://www.inmobiliariaartrutx.com/panel/inmuebles/4568/img/01.jpg",
+      "https://www.inmobiliariaartrutx.com/panel/inmuebles/4568/img/02.jpg"
+    ],
+    "fecha_scraping": "2026-12-14T09:28:17.561764",
+    "fecha_ultima_actualizacion": null
   }
 ]
