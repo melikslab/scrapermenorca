@@ -96177,7 +96177,7 @@
     "referencia": "4748",
     "titulo": "Villa con licencia turística en costa sur de Ciutadella de Menorca.",
     "ubicacion": "Ciutadella; Cap D´Artruix",
-    "precio": 760000,
+    "precio": 750000,
     "metros": 189,
     "metros_parcela": null,
     "habitaciones": 3,
@@ -96197,7 +96197,7 @@
       "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4748/20727075.jpg"
     ],
     "fecha_scraping": "2026-04-19T22:59:06.897272",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": "2026-12-16T10:00:36.419624"
   },
   {
     "referencia": "4750",
@@ -96519,7 +96519,7 @@
     "referencia": "4823",
     "titulo": "Casa a reformar con patio en Ciutadella - Menorca",
     "ubicacion": "Ciutadella",
-    "precio": 630000,
+    "precio": 590000000,
     "metros": 202,
     "metros_parcela": null,
     "habitaciones": 6,
@@ -96534,12 +96534,12 @@
     "alquiler": false,
     "url_detalle": "https://www.ponsmorales.com/es/venta/ref-4823",
     "inmobiliaria": "Pons Morales",
-    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4823/28347580.jpg",
+    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4823/28347582.jpg",
     "galeria": [
-      "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4823/28347580.jpg"
+      "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4823/28347582.jpg"
     ],
     "fecha_scraping": "2026-04-19T22:59:06.901507",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": "2026-12-16T10:00:36.419687"
   },
   {
     "referencia": "4835",
@@ -101617,7 +101617,7 @@
   },
   {
     "referencia": "23101672",
-    "titulo": "Encantadora y luminosa casa en planta alta en Mahón",
+    "titulo": "Casa en el centro de Mahón con terraza",
     "ubicacion": "Maó - Mahón; Maó",
     "precio": 325000,
     "metros": null,
@@ -101634,12 +101634,12 @@
     "alquiler": false,
     "url_detalle": "https://www.casasenmenorca.com/inmueble/encantadora-y-luminosa-casa-en-planta-alta-en-mahon/23101672",
     "inmobiliaria": "Casas en Menorca",
-    "imagen_destacada": "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P27063990/Tphoto/IDb6f69c01-0000-0500-0000-000015b399c7.jpg",
+    "imagen_destacada": "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P27063990/Tphoto/IDb6f69c01-0000-0500-0000-00001b29451d.jpg",
     "galeria": [
-      "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P27063990/Tphoto/IDb6f69c01-0000-0500-0000-000015b399c7.jpg"
+      "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P27063990/Tphoto/IDb6f69c01-0000-0500-0000-00001b29451d.jpg"
     ],
     "fecha_scraping": "2026-04-20T21:57:43.430813",
-    "fecha_ultima_actualizacion": "2026-12-11T11:06:25.159139"
+    "fecha_ultima_actualizacion": "2026-12-16T09:43:59.917920"
   },
   {
     "referencia": "20688106",
@@ -115003,7 +115003,7 @@
     "ubicacion": "Ciutadella",
     "precio": 895000,
     "metros": 362,
-    "metros_parcela": 2157,
+    "metros_parcela": 2470,
     "habitaciones": 3,
     "banos": 1,
     "tipo": "Casa",
@@ -115047,7 +115047,7 @@
       "https://images.bonninsanso.com/4/f/propiedades_fotos_716833_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-04-27T21:59:30.087883",
-    "fecha_ultima_actualizacion": "2026-10-29T12:20:50.702237"
+    "fecha_ultima_actualizacion": "2026-12-16T09:35:12.197102"
   },
   {
     "referencia": "37038",
@@ -124781,9 +124781,9 @@
     "alquiler": false,
     "url_detalle": "https://www.ponsmorales.com/es/venta/ref-4747",
     "inmobiliaria": "Pons Morales",
-    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4747/26755937.jpg",
+    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4747/26755944.jpg",
     "galeria": [
-      "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4747/26755937.jpg"
+      "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4747/26755944.jpg"
     ],
     "fecha_scraping": "2026-06-05T22:21:01.297081",
     "fecha_ultima_actualizacion": "2026-10-29T11:53:59.276342"
@@ -133729,8 +133729,8 @@
     "titulo": "Villa excepcional orientada al sur con vistas al mar en Punta Prima, Menorca",
     "ubicacion": "Sant Lluís; Punta Prima",
     "precio": 1350000,
-    "metros": 150,
-    "metros_parcela": 1073,
+    "metros": 121,
+    "metros_parcela": 1082,
     "habitaciones": 4,
     "banos": 3,
     "tipo": "Villa",
@@ -133794,7 +133794,7 @@
       "https://images.bonninsanso.com/4/1/propiedades_fotos_724303_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-07-08T22:13:41.113900",
-    "fecha_ultima_actualizacion": "2026-10-30T00:51:56.767751"
+    "fecha_ultima_actualizacion": "2026-12-16T09:37:11.734585"
   },
   {
     "referencia": "52917",
@@ -136164,7 +136164,7 @@
     "referencia": "92067",
     "titulo": "Villa de diseño en primera línea de mar – una joya mediterránea con acceso directo al mar. Menorca",
     "ubicacion": "Sant Lluís; Binibeca",
-    "precio": null,
+    "precio": 2250000,
     "metros": 86,
     "metros_parcela": 348,
     "habitaciones": 2,
@@ -136224,7 +136224,7 @@
       "https://images.bonninsanso.com/b/9/propiedades_fotos_689901_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-07-16T22:09:35.527791",
-    "fecha_ultima_actualizacion": "2026-10-30T00:49:16.016944"
+    "fecha_ultima_actualizacion": "2026-12-16T09:34:11.633246"
   },
   {
     "referencia": "m-3437-a-p",
@@ -140530,12 +140530,12 @@
     "habitaciones": 4,
     "banos": 2,
     "tipo": "Casa",
-    "estado": "",
+    "estado": "RESERVADA",
     "piscina": false,
     "garaje": false,
     "ascensor": false,
     "vistas_mar": false,
-    "vendido": false,
+    "vendido": true,
     "alquiler": false,
     "url_detalle": "https://www.bonninsanso.com/es/compra/casa-senorial-con-encanto-en-el-corazon-de-alaior-menorca/93473/",
     "inmobiliaria": "Bonnin Sanso",
@@ -140581,7 +140581,7 @@
       "https://images.bonninsanso.com/d/0/propiedades_fotos_725411_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-07-29T22:05:39.664109",
-    "fecha_ultima_actualizacion": "2026-11-15T01:03:31.790756"
+    "fecha_ultima_actualizacion": "2026-12-16T09:37:24.134192"
   },
   {
     "referencia": "93474",
@@ -144585,7 +144585,7 @@
     "habitaciones": 4,
     "banos": 3,
     "tipo": "Chalet",
-    "estado": "OBRA INICIADA! EXCLUSIVA PROMOCIÓN DE OBRA NUEVA.",
+    "estado": "RESERVADAOBRA INICIADA! EXCLUSIVA PROMOCIÓN DE OBRA NUEVA.",
     "piscina": true,
     "garaje": true,
     "ascensor": false,
@@ -144658,7 +144658,7 @@
       "https://images.bonninsanso.com/4/b/promociones_fotos_1313_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-08-05T22:16:16.455358",
-    "fecha_ultima_actualizacion": "2026-10-30T00:48:51.201804"
+    "fecha_ultima_actualizacion": "2026-12-16T09:33:51.242622"
   },
   {
     "referencia": "nueva-prom",
@@ -153745,10 +153745,10 @@
   },
   {
     "referencia": "93789",
-    "titulo": "Casa de Campo en Alcaufar a Cinco Minutos del Mar  Menorca",
+    "titulo": "Casa de campo en Alcaufar, a cinco minutos del mar, Menorca.",
     "ubicacion": "Sant Lluís",
     "precio": null,
-    "metros": 450,
+    "metros": 275,
     "metros_parcela": 6685,
     "habitaciones": 6,
     "banos": 7,
@@ -153805,7 +153805,7 @@
       "https://images.bonninsanso.com/8/9/propiedades_fotos_730632_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-09-17T23:29:18.829531",
-    "fecha_ultima_actualizacion": "2026-10-30T00:53:19.021572"
+    "fecha_ultima_actualizacion": "2026-12-16T09:38:03.162640"
   },
   {
     "referencia": "26621039",
@@ -174828,7 +174828,7 @@
   },
   {
     "referencia": "MEN74334",
-    "titulo": "Villa de 3 dormitorios con porche/terraza, amplia zona ajardinada comunitaria y a escasos metros de la playa en venta, en  Son Xoriguer Ciutadella de Menorca. Exclusiva de Dils/Lucas Fox",
+    "titulo": "Villa de 3 dormitorios con porche/terraza y una amplia zona ajardinada comunitaria en venta a escasos metros de la playa, en  Son Xoriguer, Ciutadella de Menorca. Exclusiva de Dils/Lucas Fox",
     "ubicacion": "Casas / Villas",
     "precio": 399000,
     "metros": 91,
@@ -174845,9 +174845,9 @@
     "alquiler": false,
     "url_detalle": "https://www.lucasfox.es/comprar-vivienda/espana/islas-baleares/menorca/ciudadela-de-menorca/casa-villa/men74334.html",
     "inmobiliaria": "Lucas Fox",
-    "imagen_destacada": "https://images.lucasfox.com/property/4x3_1600w/9454E7FA2E.jpg",
+    "imagen_destacada": "https://images.lucasfox.com/property/4x3_1600w/E3F89AD13D.jpg",
     "galeria": [
-      "https://images.lucasfox.com/property/4x3_1600w/9454E7FA2E.jpg",
+      "https://images.lucasfox.com/property/4x3_1600w/E3F89AD13D.jpg",
       "https://images.lucasfox.com/property/4x3_1600w/1B739735D8.jpg",
       "https://images.lucasfox.com/property/4x3_1600w/227E130BFA.jpg",
       "https://images.lucasfox.com/property/4x3_1600w/B9D0664365.jpg",
@@ -174887,18 +174887,17 @@
       "https://images.lucasfox.com/property/4x3_1600w/C376C9B650.jpg",
       "https://images.lucasfox.com/property/4x3_1600w/C89E1E278A.jpg",
       "https://images.lucasfox.com/property/4x3_1600w/547ACE9910.jpg",
-      "https://images.lucasfox.com/property/4x3_1600w/E3F89AD13D.jpg",
       "https://images.lucasfox.com/property/4x3_1600w/B85E73D990.jpg",
       "https://images.lucasfox.com/property/4x3_1600w/A2E1B6B582.jpg",
       "https://images.lucasfox.com/property/4x3_1600w/23E5F14DF0.jpg",
       "https://images.lucasfox.com/property/4x3_1600w/7F407871FE.jpg",
+      "https://images.lucasfox.com/property/4x3_1600w/ECC5BE4039.jpg",
       "https://images.lucasfox.com/property/4x3_1600w/0F4784925A.jpg",
-      "https://images.lucasfox.com/property/4x3_1600w/87EEFBD652.jpg",
       "https://images.lucasfox.com/property/4x3_1600w/F3237DD7D1.jpg",
       "https://images.lucasfox.com/property/4x3_1600w/F28B9C97A0.jpg"
     ],
     "fecha_scraping": "2026-11-25T04:24:00.316627",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": "2026-12-16T09:59:44.460883"
   },
   {
     "referencia": "5011",
@@ -176307,12 +176306,12 @@
     "habitaciones": 3,
     "banos": 2,
     "tipo": "Chalet",
-    "estado": "",
+    "estado": "ELIMINADO_WEB",
     "piscina": true,
     "garaje": true,
     "ascensor": false,
     "vistas_mar": false,
-    "vendido": false,
+    "vendido": true,
     "alquiler": false,
     "url_detalle": "https://www.bonninsanso.com/es/compra/gran-chalet-con-licencia-turistica-en-cala-morell-ciutadella-menorca/37265/",
     "inmobiliaria": "Bonnin Sanso",
@@ -176350,7 +176349,8 @@
       "https://images.bonninsanso.com/d/3/propiedades_fotos_737138_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-12-02T17:06:04.178880",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": null,
+    "fecha_eliminacion": "2026-12-16T09:33:15.437723"
   },
   {
     "referencia": "93821",
@@ -181640,6 +181640,93 @@
       "https://menorcasa.com/wp-content/uploads/2023/04/Son-Parc-43.jpg"
     ],
     "fecha_scraping": "2026-12-15T15:37:38.280440",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "94018",
+    "titulo": "Atico apartamento con vistas mar  en Es Castell, Menorca",
+    "ubicacion": "Es Castell",
+    "precio": 310000,
+    "metros": 50,
+    "metros_parcela": null,
+    "habitaciones": 2,
+    "banos": 1,
+    "tipo": "Apartamento",
+    "estado": "",
+    "piscina": false,
+    "garaje": false,
+    "ascensor": false,
+    "vistas_mar": true,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.bonninsanso.com/es/compra/atico-apartamento-con-vistas-mar-en-es-castell-menorca/94018/",
+    "inmobiliaria": "Bonnin Sanso",
+    "imagen_destacada": "https://images.bonninsanso.com/3/6/propiedades_fotos_738562_w1200_h900_wm.jpg",
+    "galeria": [
+      "https://images.bonninsanso.com/3/6/propiedades_fotos_738562_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/0/f/propiedades_fotos_738567_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/0/3/propiedades_fotos_738575_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/4/e/propiedades_fotos_738564_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/7/2/propiedades_fotos_738571_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/a/6/propiedades_fotos_738569_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/d/8/propiedades_fotos_738574_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/d/9/propiedades_fotos_738570_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/6/b/propiedades_fotos_738568_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/e/6/propiedades_fotos_738577_w1200_h900_wm.jpg"
+    ],
+    "fecha_scraping": "2026-12-16T09:39:27.063520",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "5030",
+    "titulo": "Amplia plaza de parking con ascensor cerca del centro de Ciutadella",
+    "ubicacion": "Ciutadella",
+    "precio": 38000,
+    "metros": 54,
+    "metros_parcela": null,
+    "habitaciones": 0,
+    "banos": 0,
+    "tipo": "Garaje",
+    "estado": "EXCLUSIVA",
+    "piscina": false,
+    "garaje": true,
+    "ascensor": true,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.ponsmorales.com/es/venta/ref-5030",
+    "inmobiliaria": "Pons Morales",
+    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/5030/31234891.jpg",
+    "galeria": [
+      "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/5030/31234891.jpg"
+    ],
+    "fecha_scraping": "2026-12-16T10:00:29.992622",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "5031",
+    "titulo": "Plaza de parking de 11 m² con ascensor en Ciutadella",
+    "ubicacion": "Ciutadella",
+    "precio": 23000,
+    "metros": 31,
+    "metros_parcela": null,
+    "habitaciones": 0,
+    "banos": 0,
+    "tipo": "Garaje",
+    "estado": "EXCLUSIVA",
+    "piscina": false,
+    "garaje": true,
+    "ascensor": true,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.ponsmorales.com/es/venta/ref-5031",
+    "inmobiliaria": "Pons Morales",
+    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/5031/31235219.jpg",
+    "galeria": [
+      "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/5031/31235219.jpg"
+    ],
+    "fecha_scraping": "2026-12-16T10:00:29.992839",
     "fecha_ultima_actualizacion": null
   }
 ]
