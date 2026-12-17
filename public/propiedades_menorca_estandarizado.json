@@ -51939,6 +51939,32 @@
     "fecha_ultima_actualizacion": null
   },
   {
+    "referencia": "4744",
+    "titulo": "Finca rústica con gran potencial en Es Mercadal - Menorca",
+    "ubicacion": "Es Mercadal",
+    "precio": null,
+    "metros": 1283,
+    "metros_parcela": null,
+    "habitaciones": 0,
+    "banos": 0,
+    "tipo": "Finca",
+    "estado": "",
+    "piscina": false,
+    "garaje": false,
+    "ascensor": false,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.ponsmorales.com/es/venta/ref-4744",
+    "inmobiliaria": "Pons Morales",
+    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4744/21172335.jpg",
+    "galeria": [
+      "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4744/21172335.jpg"
+    ],
+    "fecha_scraping": "2026-04-19T22:59:06.896554",
+    "fecha_ultima_actualizacion": "2026-12-17T01:54:22.365319"
+  },
+  {
     "referencia": "4746",
     "titulo": "Finca en el corazón del campo menorquín",
     "ubicacion": "Ciutadella",
@@ -53257,9 +53283,9 @@
     "alquiler": false,
     "url_detalle": "https://www.blancadeolivar.com/es/venta/ref-1023",
     "inmobiliaria": "Blanca de Olivar",
-    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmobomenorca/Images/1023/21707229-large.jpg",
+    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmobomenorca/Images/1023/30799694-large.jpg",
     "galeria": [
-      "https://media.mobiliagestion.es/Portals/inmobomenorca/Images/1023/21707229-large.jpg"
+      "https://media.mobiliagestion.es/Portals/inmobomenorca/Images/1023/30799694-large.jpg"
     ],
     "fecha_scraping": "2026-04-19T22:59:10.744928",
     "fecha_ultima_actualizacion": "2026-10-29T11:53:59.277452"
@@ -64941,9 +64967,9 @@
     "alquiler": false,
     "url_detalle": "https://www.ponsmorales.com/es/venta/ref-4907",
     "inmobiliaria": "Pons Morales",
-    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4907/27983774.jpg",
+    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4907/27983781.jpg",
     "galeria": [
-      "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4907/27983774.jpg"
+      "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4907/27983781.jpg"
     ],
     "fecha_scraping": "2026-05-13T22:20:29.272693",
     "fecha_ultima_actualizacion": null
@@ -73997,9 +74023,9 @@
     "alquiler": false,
     "url_detalle": "https://www.blancadeolivar.com/es/venta/ref-1056",
     "inmobiliaria": "Blanca de Olivar",
-    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmobomenorca/Images/1056/27473677-large.jpg",
+    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmobomenorca/Images/1056/30796571-large.jpg",
     "galeria": [
-      "https://media.mobiliagestion.es/Portals/inmobomenorca/Images/1056/27473677-large.jpg"
+      "https://media.mobiliagestion.es/Portals/inmobomenorca/Images/1056/30796571-large.jpg"
     ],
     "fecha_scraping": "2026-07-15T22:08:17.160720",
     "fecha_ultima_actualizacion": "2026-10-29T11:53:59.277510"
@@ -78565,9 +78591,9 @@
     "alquiler": false,
     "url_detalle": "https://www.ponsmorales.com/es/venta/ref-4940",
     "inmobiliaria": "Pons Morales",
-    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4940/27646638.jpg",
+    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4940/31259184.jpg",
     "galeria": [
-      "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4940/27646638.jpg"
+      "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/4940/31259184.jpg"
     ],
     "fecha_scraping": "2026-08-07T01:03:01.388508",
     "fecha_ultima_actualizacion": null
@@ -81675,7 +81701,7 @@
   },
   {
     "referencia": "26558316",
-    "titulo": "Chalet adosado en una zona muy tranquila de Mahón",
+    "titulo": "Chalet adosado en Zona tranquila de Mahón",
     "ubicacion": "Maó - Mahón; Maó",
     "precio": 698000,
     "metros": 84,
@@ -81692,12 +81718,12 @@
     "alquiler": false,
     "url_detalle": "https://www.casasenmenorca.com/inmueble/chalet-adosado-en-una-zona-muy-tranquila-de-mahon/26558316",
     "inmobiliaria": "Casas en Menorca",
-    "imagen_destacada": "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P30971586/Tphoto/IDc296d801-0000-0500-0000-00001a4f5702.jpg",
+    "imagen_destacada": "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P30971586/Tphoto/IDc296d801-0000-0500-0000-00001b296dc4.jpg",
     "galeria": [
-      "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P30971586/Tphoto/IDc296d801-0000-0500-0000-00001a4f5702.jpg"
+      "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P30971586/Tphoto/IDc296d801-0000-0500-0000-00001b296dc4.jpg"
     ],
     "fecha_scraping": "2026-09-08T23:18:16.303889",
-    "fecha_ultima_actualizacion": "2026-11-04T01:24:35.065787"
+    "fecha_ultima_actualizacion": "2026-12-17T01:47:53.565327"
   },
   {
     "referencia": "Ref. 6829",
@@ -96317,7 +96343,7 @@
     "referencia": "26966774",
     "titulo": "Piso ático con terraza y licencia en Es Castell",
     "ubicacion": "Es Castell",
-    "precio": 320000,
+    "precio": 310000,
     "metros": 23,
     "metros_parcela": null,
     "habitaciones": null,
@@ -96332,12 +96358,12 @@
     "alquiler": false,
     "url_detalle": "https://www.casasenmenorca.com/inmueble/piso-atico-con-terraza-y-licencia-en-es-castell/26966774",
     "inmobiliaria": "Casas en Menorca",
-    "imagen_destacada": "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31410204/Tphoto/ID1c48df01-0000-0500-0000-00001ad9d4d0.jpg",
+    "imagen_destacada": "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31410204/Tphoto/ID1c48df01-0000-0500-0000-00001ad9d4cd.jpg",
     "galeria": [
-      "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31410204/Tphoto/ID1c48df01-0000-0500-0000-00001ad9d4d0.jpg"
+      "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31410204/Tphoto/ID1c48df01-0000-0500-0000-00001ad9d4cd.jpg"
     ],
     "fecha_scraping": "2026-11-12T02:26:56.476076",
-    "fecha_ultima_actualizacion": "2026-11-17T03:50:57.561175"
+    "fecha_ultima_actualizacion": "2026-12-17T01:48:44.629584"
   },
   {
     "referencia": "25013",
@@ -96934,9 +96960,9 @@
     "alquiler": false,
     "url_detalle": "https://www.ponsmorales.com/es/venta/ref-5004",
     "inmobiliaria": "Pons Morales",
-    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/5004/29348892.jpg",
+    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/5004/29348896.jpg",
     "galeria": [
-      "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/5004/29348892.jpg"
+      "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/5004/29348896.jpg"
     ],
     "fecha_scraping": "2026-11-17T03:57:22.963906",
     "fecha_ultima_actualizacion": null
@@ -100584,9 +100610,9 @@
     "alquiler": false,
     "url_detalle": "https://www.blancadeolivar.com/es/venta/ref-1061",
     "inmobiliaria": "Blanca de Olivar",
-    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmobomenorca/Images/1061/30865025-large.jpg",
+    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmobomenorca/Images/1061/31233482-large.jpg",
     "galeria": [
-      "https://media.mobiliagestion.es/Portals/inmobomenorca/Images/1061/30865025-large.jpg"
+      "https://media.mobiliagestion.es/Portals/inmobomenorca/Images/1061/31233482-large.jpg"
     ],
     "fecha_scraping": "2026-12-02T17:17:38.449038",
     "fecha_ultima_actualizacion": null
@@ -105100,41 +105126,6 @@
     "fecha_ultima_actualizacion": null
   },
   {
-    "referencia": "94018",
-    "titulo": "Atico apartamento con vistas mar  en Es Castell, Menorca",
-    "ubicacion": "Es Castell",
-    "precio": 310000,
-    "metros": 50,
-    "metros_parcela": null,
-    "habitaciones": 2,
-    "banos": 1,
-    "tipo": "Apartamento",
-    "estado": "",
-    "piscina": false,
-    "garaje": false,
-    "ascensor": false,
-    "vistas_mar": true,
-    "vendido": false,
-    "alquiler": false,
-    "url_detalle": "https://www.bonninsanso.com/es/compra/atico-apartamento-con-vistas-mar-en-es-castell-menorca/94018/",
-    "inmobiliaria": "Bonnin Sanso",
-    "imagen_destacada": "https://images.bonninsanso.com/3/6/propiedades_fotos_738562_w1200_h900_wm.jpg",
-    "galeria": [
-      "https://images.bonninsanso.com/3/6/propiedades_fotos_738562_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/0/f/propiedades_fotos_738567_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/0/3/propiedades_fotos_738575_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/4/e/propiedades_fotos_738564_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/7/2/propiedades_fotos_738571_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/a/6/propiedades_fotos_738569_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/d/8/propiedades_fotos_738574_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/d/9/propiedades_fotos_738570_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/6/b/propiedades_fotos_738568_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/e/6/propiedades_fotos_738577_w1200_h900_wm.jpg"
-    ],
-    "fecha_scraping": "2026-12-16T09:39:27.063520",
-    "fecha_ultima_actualizacion": null
-  },
-  {
     "referencia": "5030",
     "titulo": "Amplia plaza de parking con ascensor cerca del centro de Ciutadella",
     "ubicacion": "Ciutadella",
@@ -105184,6 +105175,108 @@
       "https://media.mobiliagestion.es/Portals/inmoponsmorales/Images/5031/31235219.jpg"
     ],
     "fecha_scraping": "2026-12-16T10:00:29.992839",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "5056",
+    "titulo": "CASA A REFORMAR",
+    "ubicacion": "Ciutadella",
+    "precio": 498750,
+    "metros": 98,
+    "metros_parcela": 198,
+    "habitaciones": 3,
+    "banos": 1,
+    "tipo": "Casa",
+    "estado": "",
+    "piscina": false,
+    "garaje": false,
+    "ascensor": false,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.inmobiliariaartrutx.com/detalles-propiedad.php?id_p=4576",
+    "inmobiliaria": "Inmobiliaria Artrutx",
+    "imagen_destacada": "https://www.inmobiliariaartrutx.com/panel/inmuebles/4576/img/01.jpg",
+    "galeria": [
+      "https://www.inmobiliariaartrutx.com/panel/inmuebles/4576/img/01.jpg",
+      "https://www.inmobiliariaartrutx.com/panel/inmuebles/4576/img/02.jpg",
+      "https://www.inmobiliariaartrutx.com/panel/inmuebles/4576/img/03.jpg"
+    ],
+    "fecha_scraping": "2026-12-17T01:45:38.796155",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "93886",
+    "titulo": "Interesante oportunidad en el centro de Mahón. Menorca.",
+    "ubicacion": "Maó",
+    "precio": 198500,
+    "metros": 76,
+    "metros_parcela": null,
+    "habitaciones": 1,
+    "banos": 1,
+    "tipo": null,
+    "estado": "",
+    "piscina": false,
+    "garaje": false,
+    "ascensor": true,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.bonninsanso.com/es/compra/interesante-oportunidad-en-el-centro-de-mahon-menorca/93886/",
+    "inmobiliaria": "Bonnin Sanso",
+    "imagen_destacada": "https://images.bonninsanso.com/6/5/propiedades_fotos_737078_w1200_h900_wm.jpg",
+    "galeria": [
+      "https://images.bonninsanso.com/6/5/propiedades_fotos_737078_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/b/a/propiedades_fotos_737063_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/4/7/propiedades_fotos_737074_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/e/c/propiedades_fotos_737064_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/c/f/propiedades_fotos_737081_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/6/6/propiedades_fotos_737060_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/4/5/propiedades_fotos_737066_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/f/3/propiedades_fotos_737062_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/a/e/propiedades_fotos_737072_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/2/7/propiedades_fotos_737088_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/a/e/propiedades_fotos_737083_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/7/5/propiedades_fotos_737084_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/d/4/propiedades_fotos_737087_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/d/8/propiedades_fotos_737080_w1200_h900_wm.jpg"
+    ],
+    "fecha_scraping": "2026-12-17T01:45:47.758321",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "94018",
+    "titulo": "Atico apartamento con licencia turistica y vistas mar  en Es Castell, Menorca",
+    "ubicacion": "Es Castell",
+    "precio": 310000,
+    "metros": 57,
+    "metros_parcela": null,
+    "habitaciones": 2,
+    "banos": 1,
+    "tipo": "Apartamento",
+    "estado": "",
+    "piscina": false,
+    "garaje": false,
+    "ascensor": false,
+    "vistas_mar": true,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.bonninsanso.com/es/compra/atico-apartamento-con-licencia-turistica-y-vistas-mar-en-es-castell-menorca/94018/",
+    "inmobiliaria": "Bonnin Sanso",
+    "imagen_destacada": "https://images.bonninsanso.com/3/6/propiedades_fotos_738562_w1200_h900_wm.jpg",
+    "galeria": [
+      "https://images.bonninsanso.com/3/6/propiedades_fotos_738562_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/0/f/propiedades_fotos_738567_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/0/3/propiedades_fotos_738575_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/4/e/propiedades_fotos_738564_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/7/2/propiedades_fotos_738571_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/a/6/propiedades_fotos_738569_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/d/8/propiedades_fotos_738574_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/d/9/propiedades_fotos_738570_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/6/b/propiedades_fotos_738568_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/e/6/propiedades_fotos_738577_w1200_h900_wm.jpg"
+    ],
+    "fecha_scraping": "2026-12-17T01:45:49.265684",
     "fecha_ultima_actualizacion": null
   }
 ]
