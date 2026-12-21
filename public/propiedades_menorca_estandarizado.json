@@ -105277,5 +105277,34 @@
     ],
     "fecha_scraping": "2026-12-19T23:54:53.769699",
     "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "E51",
+    "titulo": "Venta de piso en Ciutadella de Menorca de 88m² con 2 dormitorios y 2 baños",
+    "ubicacion": "Ciutadella",
+    "precio": 362000,
+    "metros": 76,
+    "metros_parcela": null,
+    "habitaciones": 2,
+    "banos": 2,
+    "tipo": "Piso",
+    "estado": "",
+    "piscina": true,
+    "garaje": true,
+    "ascensor": true,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://fincasmenorquinas.com/inmueble/venta-de-piso-en-ciutadella-de-menorca-de-88m²-con-2-dormitorios-y-2-baños-48",
+    "inmobiliaria": "Fincas Menorquinas",
+    "imagen_destacada": "https://0ls15DTh1T.inmocms.com/store/inmuebles/6b2796de9966c_filtre.jpg",
+    "galeria": [
+      "https://0ls15DTh1T.inmocms.com/store/inmuebles/6b2796de9966c_filtre.jpg",
+      "https://0ls15DTh1T.inmocms.com/store/inmuebles/6b2796dfa3da5_filtre-(3).jpg",
+      "https://0ls15DTh1T.inmocms.com/store/inmuebles/6b2796e0cb4e6_filtre-(2).jpg",
+      "https://0ls15DTh1T.inmocms.com/store/inmuebles/6b2796e2cfbf6_Diseno-sin-título.jpg"
+    ],
+    "fecha_scraping": "2026-12-21T00:21:51.132398",
+    "fecha_ultima_actualizacion": null
   }
 ]
