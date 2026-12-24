@@ -44752,12 +44752,12 @@
     "habitaciones": 4,
     "banos": 3,
     "tipo": "Chalet",
-    "estado": "RESERVADAOBRA INICIADA! EXCLUSIVA PROMOCIÓN DE OBRA NUEVA.",
+    "estado": "ELIMINADO_WEB",
     "piscina": true,
     "garaje": true,
     "ascensor": false,
     "vistas_mar": false,
-    "vendido": false,
+    "vendido": true,
     "alquiler": false,
     "url_detalle": "https://www.bonninsanso.com/es/compra/sa-llosa-homes-exclusiva-promocion-de-50-chalets-en-son-parc-menorca/90272/",
     "inmobiliaria": "Bonnin Sanso",
@@ -44826,7 +44826,8 @@
       "https://images.bonninsanso.com/4/b/promociones_fotos_1313_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-04-19T22:19:35.651113",
-    "fecha_ultima_actualizacion": "2026-10-29T11:15:37.744574"
+    "fecha_ultima_actualizacion": "2026-10-29T11:15:37.744574",
+    "fecha_eliminacion": "2026-12-24T01:27:03.718480"
   },
   {
     "referencia": "90276",
@@ -132833,9 +132834,9 @@
   {
     "referencia": "2130",
     "titulo": "PLAZA DE PARKING EN EL CENTRO DE MAHON",
-    "ubicacion": null,
+    "ubicacion": "Maó",
     "precio": 44000,
-    "metros": null,
+    "metros": 26,
     "metros_parcela": 11,
     "habitaciones": null,
     "banos": null,
@@ -132855,10 +132856,11 @@
       "http://www.fincasfaro.net/watermark/608143/380x380",
       "http://www.fincasfaro.net/watermark/608144/380x380",
       "http://www.fincasfaro.net/watermark/608145/380x380",
-      "http://www.fincasfaro.net/watermark/608146/380x380"
+      "http://www.fincasfaro.net/watermark/608146/380x380",
+      "http://www.fincasfaro.net/watermark/616518/600x600"
     ],
     "fecha_scraping": "2026-07-06T22:19:57.383775",
-    "fecha_ultima_actualizacion": "2026-10-30T00:54:35.607677"
+    "fecha_ultima_actualizacion": "2026-12-24T01:34:25.075606"
   },
   {
     "referencia": "2132",
@@ -155329,7 +155331,7 @@
   },
   {
     "referencia": "93793",
-    "titulo": "Casa de pueblo exquisitamente restaurada en el centro de Sant Lluís. Menorca",
+    "titulo": "Casa de pueblo exquisitamente restaurada en el centro de Sant Lluís, Menorca",
     "ubicacion": "Sant Lluís",
     "precio": 1350000,
     "metros": 228,
@@ -155339,7 +155341,7 @@
     "tipo": "Casa",
     "estado": "",
     "piscina": true,
-    "garaje": true,
+    "garaje": false,
     "ascensor": false,
     "vistas_mar": false,
     "vendido": false,
@@ -155374,7 +155376,7 @@
       "https://images.bonninsanso.com/7/7/propiedades_fotos_730564_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-09-24T23:49:37.918894",
-    "fecha_ultima_actualizacion": "2026-10-30T00:53:20.545360"
+    "fecha_ultima_actualizacion": "2026-12-24T01:32:40.076144"
   },
   {
     "referencia": "8372",
@@ -157059,7 +157061,7 @@
   },
   {
     "referencia": "27310",
-    "titulo": "Un refugio menorquín con espacios independientes cerca de Sant Lluís. Menorca",
+    "titulo": "Un refugio menorquín con espacios independientes, cerca de Sant Lluís, Menorca",
     "ubicacion": "Sant Lluís",
     "precio": 1990000,
     "metros": 283,
@@ -157156,7 +157158,7 @@
       "https://images.bonninsanso.com/d/7/propiedades_fotos_470553_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-10-03T23:42:26.763145",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": "2026-12-24T01:27:17.378641"
   },
   {
     "referencia": "37318",
@@ -157869,8 +157871,8 @@
     "titulo": "Encantadora Casa Familiar con Vistas al Mar y Licencia Turística cerca de Cala Fons, Menorca",
     "ubicacion": "Es Castell",
     "precio": 1150000,
-    "metros": 382,
-    "metros_parcela": 772,
+    "metros": 280,
+    "metros_parcela": 742,
     "habitaciones": 6,
     "banos": 4,
     "tipo": "Casa",
@@ -157919,7 +157921,7 @@
       "https://images.bonninsanso.com/1/5/propiedades_fotos_730273_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-10-08T00:53:12.745855",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": "2026-12-24T01:30:30.942734"
   },
   {
     "referencia": "93856",
@@ -162268,7 +162270,7 @@
     "referencia": "4990",
     "titulo": "CASA CON PATIO",
     "ubicacion": "Ciutadella",
-    "precio": 525000,
+    "precio": 498750,
     "metros": 90,
     "metros_parcela": null,
     "habitaciones": 2,
@@ -162303,7 +162305,7 @@
       "https://www.inmobiliariaartrutx.com/panel/inmuebles/4534/img/16.jpg"
     ],
     "fecha_scraping": "2026-10-23T23:48:44.713700",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": "2026-12-24T01:25:41.023558"
   },
   {
     "referencia": "4311",
@@ -176053,7 +176055,7 @@
     "referencia": "93972",
     "titulo": "Apartamento con vistas al mar y licencia turística, Arenal D'en Castell, Menorca",
     "ubicacion": "Es Mercadal; Arenal",
-    "precio": null,
+    "precio": 289000,
     "metros": 56,
     "metros_parcela": null,
     "habitaciones": 2,
@@ -176091,7 +176093,7 @@
       "https://images.bonninsanso.com/d/0/propiedades_fotos_737299_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-12-01T10:00:19.616644",
-    "fecha_ultima_actualizacion": "2026-12-04T10:47:52.121996"
+    "fecha_ultima_actualizacion": "2026-12-24T01:33:50.427079"
   },
   {
     "referencia": "93981",
@@ -182919,6 +182921,190 @@
       "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31651027/Tphoto/IDd3f4e201-0000-0500-0000-00001b293466.jpg"
     ],
     "fecha_scraping": "2026-12-23T01:24:58.431496",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "1667",
+    "titulo": "BUSINESS FOR SALE | TRASPASO RESTAURANTE",
+    "ubicacion": "Ciutadella",
+    "precio": 371175,
+    "metros": null,
+    "metros_parcela": null,
+    "habitaciones": null,
+    "banos": null,
+    "tipo": "Local",
+    "estado": null,
+    "piscina": false,
+    "garaje": false,
+    "ascensor": false,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://inmomenorcacentro.com/propiedad.php?id=1667",
+    "inmobiliaria": "Inmo Menorca Centro",
+    "imagen_destacada": "https://inmomenorcacentro.com/panel/inmuebles/1667/img/425.000€ (1).jpg",
+    "galeria": [
+      "https://inmomenorcacentro.com/panel/inmuebles/1667/img/425.000€ (1).jpg"
+    ],
+    "fecha_scraping": "2026-12-24T01:26:07.286843",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "37334",
+    "titulo": "Es Molí de Baix: Un oasis histórico y autosuficiente en el corazón de Menorca, Ferreries",
+    "ubicacion": "Ferreries",
+    "precio": null,
+    "metros": null,
+    "metros_parcela": null,
+    "habitaciones": 8,
+    "banos": 4,
+    "tipo": null,
+    "estado": "",
+    "piscina": true,
+    "garaje": true,
+    "ascensor": false,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.bonninsanso.com/es/compra/es-moli-de-baix-un-oasis-historico-y-autosuficiente-en-el-corazon-de-menorca-ferreries/37334/",
+    "inmobiliaria": "Bonnin Sanso",
+    "imagen_destacada": "https://images.bonninsanso.com/7/c/propiedades_fotos_735740_w1200_h900_wm.jpg",
+    "galeria": [
+      "https://images.bonninsanso.com/7/c/propiedades_fotos_735740_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/1/c/propiedades_fotos_735712_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/2/3/propiedades_fotos_735739_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/2/d/propiedades_fotos_735730_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/8/9/propiedades_fotos_735729_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/a/b/propiedades_fotos_737456_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/e/8/propiedades_fotos_735724_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/4/1/propiedades_fotos_737455_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/a/3/propiedades_fotos_737454_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/7/f/propiedades_fotos_735722_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/5/4/propiedades_fotos_735713_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/c/8/propiedades_fotos_735715_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/b/f/propiedades_fotos_735710_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/9/8/propiedades_fotos_735786_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/3/9/propiedades_fotos_737466_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/6/7/propiedades_fotos_737467_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/5/4/propiedades_fotos_737464_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/7/3/propiedades_fotos_735773_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/e/c/propiedades_fotos_737463_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/3/4/propiedades_fotos_737469_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/b/5/propiedades_fotos_737461_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/a/b/propiedades_fotos_737462_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/4/4/propiedades_fotos_737458_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/0/4/propiedades_fotos_737457_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/f/2/propiedades_fotos_737460_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/3/5/propiedades_fotos_735738_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/e/7/propiedades_fotos_735782_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/6/6/propiedades_fotos_735737_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/9/6/propiedades_fotos_735736_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/2/a/propiedades_fotos_735733_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/2/9/propiedades_fotos_735732_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/e/2/propiedades_fotos_735794_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/4/d/propiedades_fotos_735793_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/d/6/propiedades_fotos_735792_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/a/8/propiedades_fotos_735791_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/5/e/propiedades_fotos_735790_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/9/9/propiedades_fotos_735784_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/1/e/propiedades_fotos_735717_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/2/8/propiedades_fotos_735797_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/a/1/propiedades_fotos_735755_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/f/2/propiedades_fotos_735753_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/3/d/propiedades_fotos_735757_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/7/d/propiedades_fotos_735779_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/c/9/propiedades_fotos_735741_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/5/e/propiedades_fotos_735749_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/3/0/propiedades_fotos_735745_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/1/7/propiedades_fotos_735751_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/7/e/propiedades_fotos_735798_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/a/f/propiedades_fotos_735719_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/0/f/propiedades_fotos_735720_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/4/5/propiedades_fotos_735743_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/8/f/propiedades_fotos_735750_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/2/7/propiedades_fotos_735752_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/2/a/propiedades_fotos_735780_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/f/1/propiedades_fotos_735781_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/e/7/propiedades_fotos_735799_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/e/c/propiedades_fotos_735800_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/b/f/propiedades_fotos_735801_w1200_h900_wm.jpg"
+    ],
+    "fecha_scraping": "2026-12-24T01:27:20.413673",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "2167",
+    "titulo": "Garaje privado de 161 m² reformado cerca de Avenida Menorca – Maó",
+    "ubicacion": null,
+    "precio": 155000,
+    "metros": 161,
+    "metros_parcela": null,
+    "habitaciones": null,
+    "banos": null,
+    "tipo": "Garaje",
+    "estado": null,
+    "piscina": false,
+    "garaje": true,
+    "ascensor": false,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "http://www.fincasfaro.net/es/ficha/2167/",
+    "inmobiliaria": "Fincas Faro",
+    "imagen_destacada": "http://www.fincasfaro.net/watermark/616552/380x380",
+    "galeria": [
+      "http://www.fincasfaro.net/watermark/616552/380x380",
+      "http://www.fincasfaro.net/watermark/616553/380x380",
+      "http://www.fincasfaro.net/watermark/616554/380x380",
+      "http://www.fincasfaro.net/watermark/616555/380x380",
+      "http://www.fincasfaro.net/watermark/616556/380x380",
+      "http://www.fincasfaro.net/watermark/616557/380x380",
+      "http://www.fincasfaro.net/watermark/616558/380x380",
+      "http://www.fincasfaro.net/watermark/616559/380x380",
+      "http://www.fincasfaro.net/watermark/616560/380x380",
+      "http://www.fincasfaro.net/watermark/616561/380x380",
+      "http://www.fincasfaro.net/watermark/616562/380x380",
+      "http://www.fincasfaro.net/watermark/616564/380x380"
+    ],
+    "fecha_scraping": "2026-12-24T01:34:38.310229",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "2166",
+    "titulo": "Plaza de aparcamiento en venta en el centro de Mahón – Parking Ses Bruixes",
+    "ubicacion": "Maó",
+    "precio": 41500,
+    "metros": 26,
+    "metros_parcela": 11,
+    "habitaciones": null,
+    "banos": null,
+    "tipo": "Garaje",
+    "estado": null,
+    "piscina": false,
+    "garaje": true,
+    "ascensor": true,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "http://www.fincasfaro.net/es/ficha/2166/",
+    "inmobiliaria": "Fincas Faro",
+    "imagen_destacada": "http://www.fincasfaro.net/watermark/616518/380x380",
+    "galeria": [
+      "http://www.fincasfaro.net/watermark/616518/380x380",
+      "http://www.fincasfaro.net/watermark/616519/380x380",
+      "http://www.fincasfaro.net/watermark/616520/380x380",
+      "http://www.fincasfaro.net/watermark/616521/380x380",
+      "http://www.fincasfaro.net/watermark/616522/380x380",
+      "http://www.fincasfaro.net/watermark/616523/380x380",
+      "http://www.fincasfaro.net/watermark/616524/380x380",
+      "http://www.fincasfaro.net/watermark/616525/380x380",
+      "http://www.fincasfaro.net/watermark/616526/380x380",
+      "http://www.fincasfaro.net/watermark/616527/380x380",
+      "http://www.fincasfaro.net/watermark/616528/380x380",
+      "http://www.fincasfaro.net/watermark/616529/380x380",
+      "http://www.fincasfaro.net/watermark/608142/600x600"
+    ],
+    "fecha_scraping": "2026-12-24T01:34:46.597212",
     "fecha_ultima_actualizacion": null
   }
 ]
