@@ -66782,9 +66782,9 @@
     "alquiler": false,
     "url_detalle": "https://www.blancadeolivar.com/es/venta/ref-1053",
     "inmobiliaria": "Blanca de Olivar",
-    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmobomenorca/Images/1053/27395111-large.jpg",
+    "imagen_destacada": "https://media.mobiliagestion.es/Portals/inmobomenorca/Images/1053/27395113-large.jpg",
     "galeria": [
-      "https://media.mobiliagestion.es/Portals/inmobomenorca/Images/1053/27395111-large.jpg"
+      "https://media.mobiliagestion.es/Portals/inmobomenorca/Images/1053/27395113-large.jpg"
     ],
     "fecha_scraping": "2026-06-02T23:06:42.761080",
     "fecha_ultima_actualizacion": "2026-10-29T11:53:59.277496"
@@ -78489,32 +78489,6 @@
     ],
     "fecha_scraping": "2026-08-10T21:50:54.385028",
     "fecha_ultima_actualizacion": "2026-10-29T11:53:59.276938"
-  },
-  {
-    "referencia": "26419635",
-    "titulo": "Apartamento con piscina y vistas al mar en Arenal d'en Castell",
-    "ubicacion": "Es Mercadal; Es Mercadal; Arenal",
-    "precio": 235000,
-    "metros": null,
-    "metros_parcela": null,
-    "habitaciones": null,
-    "banos": null,
-    "tipo": "Apartamento",
-    "estado": null,
-    "piscina": true,
-    "garaje": false,
-    "ascensor": false,
-    "vistas_mar": true,
-    "vendido": false,
-    "alquiler": false,
-    "url_detalle": "https://www.casasenmenorca.com/inmueble/apartamento-con-piscina-y-vistas-al-mar-en-arenal-den-castell/26419635",
-    "inmobiliaria": "Casas en Menorca",
-    "imagen_destacada": "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P30822251/Tphoto/ID6b4fd601-0000-0500-0000-00001a23d282.jpg",
-    "galeria": [
-      "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P30822251/Tphoto/ID6b4fd601-0000-0500-0000-00001a23d282.jpg"
-    ],
-    "fecha_scraping": "2026-08-11T21:56:05.796698",
-    "fecha_ultima_actualizacion": "2026-10-30T00:57:18.066607"
   },
   {
     "referencia": "26418707",
@@ -90932,39 +90906,6 @@
     ],
     "fecha_scraping": "2026-10-29T11:48:58.737684",
     "fecha_ultima_actualizacion": "2026-11-23T01:50:25.043407"
-  },
-  {
-    "referencia": "E42",
-    "titulo": "Venta en exclusiva de Local comercial de 53m² en Ciutadella de Menorca",
-    "ubicacion": "Ciutadella",
-    "precio": 295000,
-    "metros": 49,
-    "metros_parcela": null,
-    "habitaciones": null,
-    "banos": null,
-    "tipo": "Local",
-    "estado": "",
-    "piscina": false,
-    "garaje": false,
-    "ascensor": false,
-    "vistas_mar": false,
-    "vendido": false,
-    "alquiler": false,
-    "url_detalle": "https://fincasmenorquinas.com/inmueble/venta-en-exclusiva-de-local-comercial-de-53m²-en-ciutadella-de-menorca-39",
-    "inmobiliaria": "Fincas Menorquinas",
-    "imagen_destacada": "https://0ls15DTh1T.inmocms.com/store/inmuebles/6ac9ff20624b3_filtre.jpg",
-    "galeria": [
-      "https://0ls15DTh1T.inmocms.com/store/inmuebles/6ac9ff20624b3_filtre.jpg",
-      "https://0ls15DTh1T.inmocms.com/store/inmuebles/6ac9ff211daba_filtre-(3).jpg",
-      "https://0ls15DTh1T.inmocms.com/store/inmuebles/6ac9ff226cf57_filtre-(6).jpg",
-      "https://0ls15DTh1T.inmocms.com/store/inmuebles/6ac9ff2346cde_filtre-(7).jpg",
-      "https://0ls15DTh1T.inmocms.com/store/inmuebles/6ac9ff23e9b90_filtre-(8).jpg",
-      "https://0ls15DTh1T.inmocms.com/store/inmuebles/6ac9ff2488783_filtre-(4).jpg",
-      "https://0ls15DTh1T.inmocms.com/store/inmuebles/6ac9ff25345fe_filtre-(2).jpg",
-      "https://0ls15DTh1T.inmocms.com/store/inmuebles/6ac9ff25c3f74_filtre-(5).jpg"
-    ],
-    "fecha_scraping": "2026-10-29T11:49:11.358838",
-    "fecha_ultima_actualizacion": null
   },
   {
     "referencia": "E41",
@@ -105518,6 +105459,58 @@
       "http://www.fincasfaro.net/watermark/608142/600x600"
     ],
     "fecha_scraping": "2026-12-24T01:34:46.597212",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "27202874",
+    "titulo": "Casa con ascensor y gran terraza en Mahón",
+    "ubicacion": "Maó - Mahón; Maó",
+    "precio": 670000,
+    "metros": null,
+    "metros_parcela": null,
+    "habitaciones": null,
+    "banos": null,
+    "tipo": "Casa",
+    "estado": null,
+    "piscina": false,
+    "garaje": false,
+    "ascensor": true,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.casasenmenorca.com/inmueble/casa-con-ascensor-y-gran-terraza-en-mahon/27202874",
+    "inmobiliaria": "Casas en Menorca",
+    "imagen_destacada": "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31669802/Tphoto/ID2a3ee301-0000-0500-0000-00001b322606.jpg",
+    "galeria": [
+      "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31669802/Tphoto/ID2a3ee301-0000-0500-0000-00001b322606.jpg"
+    ],
+    "fecha_scraping": "2026-12-25T01:16:52.703152",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "27205839",
+    "titulo": "Casa con proyecto de reforma en el centro de Ciutadella",
+    "ubicacion": "Ciutadella",
+    "precio": 470000,
+    "metros": null,
+    "metros_parcela": null,
+    "habitaciones": null,
+    "banos": null,
+    "tipo": "Casa",
+    "estado": null,
+    "piscina": false,
+    "garaje": false,
+    "ascensor": false,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.casasenmenorca.com/inmueble/casa-con-proyecto-de-reforma-en-el-centro-de-ciutadella/27205839",
+    "inmobiliaria": "Casas en Menorca",
+    "imagen_destacada": "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31672594/Tphoto/ID1249e301-0000-0500-0000-00001b3360e2.jpg",
+    "galeria": [
+      "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31672594/Tphoto/ID1249e301-0000-0500-0000-00001b3360e2.jpg"
+    ],
+    "fecha_scraping": "2026-12-25T01:16:53.943305",
     "fecha_ultima_actualizacion": null
   }
 ]
