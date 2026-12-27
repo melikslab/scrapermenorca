@@ -73057,7 +73057,7 @@
     "titulo": "Parking en Maó",
     "ubicacion": "Maó",
     "precio": 20000,
-    "metros": 8,
+    "metros": 26,
     "metros_parcela": 11,
     "habitaciones": null,
     "banos": null,
@@ -73074,10 +73074,11 @@
     "imagen_destacada": "http://www.fincasfaro.net/watermark/608389/600x600",
     "galeria": [
       "http://www.fincasfaro.net/watermark/608389/600x600",
+      "http://www.fincasfaro.net/watermark/616518/600x600",
       "http://www.fincasfaro.net/watermark/608142/600x600"
     ],
     "fecha_scraping": "2026-04-19T22:43:29.988559",
-    "fecha_ultima_actualizacion": "2026-11-07T00:59:35.202963"
+    "fecha_ultima_actualizacion": "2026-12-27T00:40:46.522047"
   },
   {
     "referencia": "1098",
@@ -87330,18 +87331,18 @@
     "referencia": "2032",
     "titulo": "Parcela urbana de 140 m² en Es Migjorn Gran",
     "ubicacion": "Es Migjorn Gran",
-    "precio": 138000,
+    "precio": null,
     "metros": 140,
     "metros_parcela": null,
     "habitaciones": null,
     "banos": null,
     "tipo": "Solar",
-    "estado": null,
+    "estado": "VENDIDO",
     "piscina": false,
     "garaje": false,
     "ascensor": false,
     "vistas_mar": false,
-    "vendido": false,
+    "vendido": true,
     "alquiler": false,
     "url_detalle": "https://www.vidalmenorca.com/es/propiedades/parcela-urbana-de-140-m-en-es-migjorn-gran/3172",
     "inmobiliaria": "Vidal Menorca",
@@ -87353,7 +87354,7 @@
       "https://www.vidalmenorca.com/static/uploads/img_4054.lazy.jpg"
     ],
     "fecha_scraping": "2026-04-19T22:54:18.287640",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": "2026-12-27T00:43:51.037525"
   },
   {
     "referencia": "2003",
@@ -178523,12 +178524,12 @@
     "habitaciones": 2,
     "banos": 2,
     "tipo": "Casa",
-    "estado": "",
+    "estado": "RESERVADA",
     "piscina": true,
     "garaje": false,
     "ascensor": false,
     "vistas_mar": false,
-    "vendido": false,
+    "vendido": true,
     "alquiler": false,
     "url_detalle": "https://www.bonninsanso.com/es/compra/antiguo-establo-convertido-en-vivienda-cerca-es-castell-y-cala-san-esteban-paraje-de-binisaida-menorca/23622/",
     "inmobiliaria": "Bonnin Sanso",
@@ -178556,7 +178557,7 @@
       "https://images.bonninsanso.com/b/c/propiedades_fotos_732427_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-12-11T10:55:56.797467",
-    "fecha_ultima_actualizacion": "2026-12-15T15:26:14.326998"
+    "fecha_ultima_actualizacion": "2026-12-27T00:33:59.193427"
   },
   {
     "referencia": "27182114",

@@ -39814,7 +39814,7 @@
     "titulo": "Parking en Maó",
     "ubicacion": "Maó",
     "precio": 20000,
-    "metros": 8,
+    "metros": 26,
     "metros_parcela": 11,
     "habitaciones": null,
     "banos": null,
@@ -39831,10 +39831,11 @@
     "imagen_destacada": "http://www.fincasfaro.net/watermark/608389/600x600",
     "galeria": [
       "http://www.fincasfaro.net/watermark/608389/600x600",
+      "http://www.fincasfaro.net/watermark/616518/600x600",
       "http://www.fincasfaro.net/watermark/608142/600x600"
     ],
     "fecha_scraping": "2026-04-19T22:43:29.988559",
-    "fecha_ultima_actualizacion": "2026-11-07T00:59:35.202963"
+    "fecha_ultima_actualizacion": "2026-12-27T00:40:46.522047"
   },
   {
     "referencia": "1628",
@@ -48781,35 +48782,6 @@
       "https://www.vidalmenorca.com/static/uploads/035.lazy.jpeg"
     ],
     "fecha_scraping": "2026-04-19T22:54:13.789920",
-    "fecha_ultima_actualizacion": null
-  },
-  {
-    "referencia": "2032",
-    "titulo": "Parcela urbana de 140 m² en Es Migjorn Gran",
-    "ubicacion": "Es Migjorn Gran",
-    "precio": 138000,
-    "metros": 140,
-    "metros_parcela": null,
-    "habitaciones": null,
-    "banos": null,
-    "tipo": "Solar",
-    "estado": null,
-    "piscina": false,
-    "garaje": false,
-    "ascensor": false,
-    "vistas_mar": false,
-    "vendido": false,
-    "alquiler": false,
-    "url_detalle": "https://www.vidalmenorca.com/es/propiedades/parcela-urbana-de-140-m-en-es-migjorn-gran/3172",
-    "inmobiliaria": "Vidal Menorca",
-    "imagen_destacada": "https://www.vidalmenorca.com/static/uploads/img_4050.lazy.jpg",
-    "galeria": [
-      "https://www.vidalmenorca.com/static/uploads/img_4050.lazy.jpg",
-      "https://www.vidalmenorca.com/static/uploads/img_4052.lazy.jpg",
-      "https://www.vidalmenorca.com/static/uploads/img_4052001.lazy.jpg",
-      "https://www.vidalmenorca.com/static/uploads/img_4054.lazy.jpg"
-    ],
-    "fecha_scraping": "2026-04-19T22:54:18.287640",
     "fecha_ultima_actualizacion": null
   },
   {
@@ -101189,51 +101161,6 @@
     ],
     "fecha_scraping": "2026-12-11T10:53:38.898568",
     "fecha_ultima_actualizacion": null
-  },
-  {
-    "referencia": "23622",
-    "titulo": "Antiguo establo convertido en vivienda  Cerca Es Castell y Cala San Esteban (paraje de Binisaida) Menorca",
-    "ubicacion": "Es Castell",
-    "precio": null,
-    "metros": 132,
-    "metros_parcela": 1743,
-    "habitaciones": 2,
-    "banos": 2,
-    "tipo": "Casa",
-    "estado": "",
-    "piscina": true,
-    "garaje": false,
-    "ascensor": false,
-    "vistas_mar": false,
-    "vendido": false,
-    "alquiler": false,
-    "url_detalle": "https://www.bonninsanso.com/es/compra/antiguo-establo-convertido-en-vivienda-cerca-es-castell-y-cala-san-esteban-paraje-de-binisaida-menorca/23622/",
-    "inmobiliaria": "Bonnin Sanso",
-    "imagen_destacada": "https://images.bonninsanso.com/5/e/propiedades_fotos_732403_w1200_h900_wm.jpg",
-    "galeria": [
-      "https://images.bonninsanso.com/5/e/propiedades_fotos_732403_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/b/9/propiedades_fotos_732420_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/f/5/propiedades_fotos_732401_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/c/b/propiedades_fotos_732398_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/f/9/propiedades_fotos_732399_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/e/0/propiedades_fotos_732424_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/0/b/propiedades_fotos_732396_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/3/a/propiedades_fotos_732395_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/b/1/propiedades_fotos_732417_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/1/3/propiedades_fotos_732416_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/8/e/propiedades_fotos_732397_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/d/3/propiedades_fotos_732426_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/5/4/propiedades_fotos_732425_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/9/b/propiedades_fotos_732400_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/6/1/propiedades_fotos_732402_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/b/a/propiedades_fotos_732406_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/8/7/propiedades_fotos_732407_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/a/a/propiedades_fotos_732393_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/5/b/propiedades_fotos_732394_w1200_h900_wm.jpg",
-      "https://images.bonninsanso.com/b/c/propiedades_fotos_732427_w1200_h900_wm.jpg"
-    ],
-    "fecha_scraping": "2026-12-11T10:55:56.797467",
-    "fecha_ultima_actualizacion": "2026-12-15T15:26:14.326998"
   },
   {
     "referencia": "27182114",
