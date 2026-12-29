@@ -29094,12 +29094,12 @@
     "habitaciones": 2,
     "banos": null,
     "tipo": null,
-    "estado": "",
+    "estado": "ELIMINADO_WEB",
     "piscina": false,
     "garaje": false,
     "ascensor": false,
     "vistas_mar": false,
-    "vendido": false,
+    "vendido": true,
     "alquiler": false,
     "url_detalle": "https://www.bonninsanso.com/es/compra/encantadora-casita-de-pescadores-menorquina-situada-a-pie-de-playa-en-menorca/21812/",
     "inmobiliaria": "Bonnin Sanso",
@@ -29123,7 +29123,8 @@
       "https://images.bonninsanso.com/e/d/propiedades_fotos_422544_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-04-19T22:06:35.455804",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": null,
+    "fecha_eliminacion": "2026-12-29T03:38:51.466485"
   },
   {
     "referencia": "91971",
@@ -59248,12 +59249,12 @@
     "habitaciones": 3,
     "banos": 2,
     "tipo": "Apartamento",
-    "estado": "",
+    "estado": "ELIMINADO_WEB",
     "piscina": true,
     "garaje": true,
     "ascensor": true,
     "vistas_mar": false,
-    "vendido": false,
+    "vendido": true,
     "alquiler": false,
     "url_detalle": "https://www.bonninsanso.com/es/compra/apartamento-en-cala-millor/46013/",
     "inmobiliaria": "Bonnin Sanso",
@@ -59267,7 +59268,8 @@
       "https://images.bonninsanso.com/f/2/propiedades_fotos_694572_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-04-19T22:29:54.986666",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": null,
+    "fecha_eliminacion": "2026-12-29T03:38:51.466548"
   },
   {
     "referencia": "92714",
@@ -59321,12 +59323,12 @@
     "habitaciones": 3,
     "banos": 2,
     "tipo": "Apartamento",
-    "estado": "",
+    "estado": "ELIMINADO_WEB",
     "piscina": true,
     "garaje": true,
     "ascensor": true,
     "vistas_mar": false,
-    "vendido": false,
+    "vendido": true,
     "alquiler": false,
     "url_detalle": "https://www.bonninsanso.com/es/compra/apartamento-en-cala-millor/46014/",
     "inmobiliaria": "Bonnin Sanso",
@@ -59340,7 +59342,8 @@
       "https://images.bonninsanso.com/f/b/propiedades_fotos_694592_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-04-19T22:29:59.453006",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": null,
+    "fecha_eliminacion": "2026-12-29T03:38:51.466561"
   },
   {
     "referencia": "46015",
@@ -59352,12 +59355,12 @@
     "habitaciones": 3,
     "banos": 2,
     "tipo": "Apartamento",
-    "estado": "",
+    "estado": "ELIMINADO_WEB",
     "piscina": true,
     "garaje": true,
     "ascensor": true,
     "vistas_mar": false,
-    "vendido": false,
+    "vendido": true,
     "alquiler": false,
     "url_detalle": "https://www.bonninsanso.com/es/compra/apartamento-en-cala-millor/46015/",
     "inmobiliaria": "Bonnin Sanso",
@@ -59371,7 +59374,8 @@
       "https://images.bonninsanso.com/2/b/propiedades_fotos_694593_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-04-19T22:30:01.747018",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": null,
+    "fecha_eliminacion": "2026-12-29T03:38:51.466567"
   },
   {
     "referencia": "46016",
@@ -59383,12 +59387,12 @@
     "habitaciones": 2,
     "banos": 2,
     "tipo": "Apartamento",
-    "estado": "ELIMINADO_WEB",
+    "estado": "",
     "piscina": true,
     "garaje": true,
     "ascensor": true,
     "vistas_mar": false,
-    "vendido": true,
+    "vendido": false,
     "alquiler": false,
     "url_detalle": "https://www.bonninsanso.com/es/compra/apartamento-en-cala-millor/46016/",
     "inmobiliaria": "Bonnin Sanso",
@@ -59402,8 +59406,7 @@
       "https://images.bonninsanso.com/5/6/propiedades_fotos_694594_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-04-19T22:30:04.026150",
-    "fecha_ultima_actualizacion": null,
-    "fecha_eliminacion": "2026-06-10T22:54:11.797155"
+    "fecha_ultima_actualizacion": "2026-12-29T03:47:46.073914"
   },
   {
     "referencia": "46017",
@@ -59415,12 +59418,12 @@
     "habitaciones": 2,
     "banos": 2,
     "tipo": "Apartamento",
-    "estado": "",
+    "estado": "ELIMINADO_WEB",
     "piscina": true,
     "garaje": true,
     "ascensor": true,
     "vistas_mar": false,
-    "vendido": false,
+    "vendido": true,
     "alquiler": false,
     "url_detalle": "https://www.bonninsanso.com/es/compra/apartamento-en-cala-millor/46017/",
     "inmobiliaria": "Bonnin Sanso",
@@ -59434,7 +59437,8 @@
       "https://images.bonninsanso.com/f/d/propiedades_fotos_694647_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-04-19T22:30:06.279912",
-    "fecha_ultima_actualizacion": null
+    "fecha_ultima_actualizacion": null,
+    "fecha_eliminacion": "2026-12-29T03:38:51.466573"
   },
   {
     "referencia": "46018",
@@ -59540,12 +59544,12 @@
     "habitaciones": 2,
     "banos": 2,
     "tipo": "Apartamento",
-    "estado": "ELIMINADO_WEB",
+    "estado": "",
     "piscina": true,
     "garaje": true,
     "ascensor": true,
     "vistas_mar": false,
-    "vendido": true,
+    "vendido": false,
     "alquiler": false,
     "url_detalle": "https://www.bonninsanso.com/es/compra/apartamento-en-cala-millor/46021/",
     "inmobiliaria": "Bonnin Sanso",
@@ -59559,8 +59563,7 @@
       "https://images.bonninsanso.com/6/6/propiedades_fotos_694651_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-04-19T22:30:15.295794",
-    "fecha_ultima_actualizacion": null,
-    "fecha_eliminacion": "2026-06-10T22:54:11.797160"
+    "fecha_ultima_actualizacion": "2026-12-29T03:47:48.676774"
   },
   {
     "referencia": "46022",
@@ -183160,6 +183163,93 @@
       "https://images.egorealestate.com/Z1280x960/OAYES/S5/C14034/P31672594/Tphoto/ID1249e301-0000-0500-0000-00001b3360e2.jpg"
     ],
     "fecha_scraping": "2026-12-25T01:16:53.943305",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "37342",
+    "titulo": "Chalet dúplex con licencia turística y piscina privada en Cala Blanca, Ciutadella, Menorca",
+    "ubicacion": "Ciutadella; Cala Blanca",
+    "precio": 665300,
+    "metros": 102,
+    "metros_parcela": 423,
+    "habitaciones": 3,
+    "banos": 2,
+    "tipo": "Chalet",
+    "estado": "",
+    "piscina": true,
+    "garaje": false,
+    "ascensor": false,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.bonninsanso.com/es/compra/chalet-duplex-con-licencia-turistica-y-piscina-privada-en-cala-blanca-ciutadella-menorca/37342/",
+    "inmobiliaria": "Bonnin Sanso",
+    "imagen_destacada": "https://images.bonninsanso.com/b/1/propiedades_fotos_736591_w1200_h900_wm.jpg",
+    "galeria": [
+      "https://images.bonninsanso.com/b/1/propiedades_fotos_736591_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/2/b/propiedades_fotos_736592_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/6/0/propiedades_fotos_736594_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/7/f/propiedades_fotos_736596_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/4/5/propiedades_fotos_736597_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/4/7/propiedades_fotos_736598_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/6/a/propiedades_fotos_736599_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/1/f/propiedades_fotos_736600_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/7/e/propiedades_fotos_736601_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/0/8/propiedades_fotos_736602_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/e/6/propiedades_fotos_736603_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/4/4/propiedades_fotos_736604_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/7/3/propiedades_fotos_736605_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/6/c/propiedades_fotos_736606_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/2/1/propiedades_fotos_736607_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/4/4/propiedades_fotos_736608_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/a/e/propiedades_fotos_736609_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/8/d/propiedades_fotos_736611_w1200_h900_wm.jpg"
+    ],
+    "fecha_scraping": "2026-12-29T03:48:42.657958",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "37343",
+    "titulo": "Chalet dúplex con licencia turística en Cala Blanca, Ciutadella, Menorca",
+    "ubicacion": "Ciutadella; Cala Blanca",
+    "precio": 665300,
+    "metros": 100,
+    "metros_parcela": 201,
+    "habitaciones": 3,
+    "banos": 2,
+    "tipo": "Chalet",
+    "estado": "",
+    "piscina": true,
+    "garaje": false,
+    "ascensor": false,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.bonninsanso.com/es/compra/chalet-duplex-con-licencia-turistica-en-cala-blanca-ciutadella-menorca/37343/",
+    "inmobiliaria": "Bonnin Sanso",
+    "imagen_destacada": "https://images.bonninsanso.com/1/d/propiedades_fotos_736612_w1200_h900_wm.jpg",
+    "galeria": [
+      "https://images.bonninsanso.com/1/d/propiedades_fotos_736612_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/b/c/propiedades_fotos_736613_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/7/a/propiedades_fotos_736615_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/d/6/propiedades_fotos_736616_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/f/7/propiedades_fotos_736618_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/f/f/propiedades_fotos_736619_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/3/3/propiedades_fotos_736617_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/9/9/propiedades_fotos_736620_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/2/9/propiedades_fotos_736621_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/c/c/propiedades_fotos_736622_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/2/8/propiedades_fotos_736623_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/e/2/propiedades_fotos_736624_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/9/b/propiedades_fotos_736625_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/4/d/propiedades_fotos_736626_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/3/5/propiedades_fotos_736627_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/9/0/propiedades_fotos_736628_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/7/5/propiedades_fotos_736629_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/e/f/propiedades_fotos_736630_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/e/1/propiedades_fotos_736631_w1200_h900_wm.jpg"
+    ],
+    "fecha_scraping": "2026-12-29T03:48:44.053224",
     "fecha_ultima_actualizacion": null
   }
 ]
