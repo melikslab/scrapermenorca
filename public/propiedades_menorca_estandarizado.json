@@ -35266,7 +35266,7 @@
     "referencia": "92848",
     "titulo": "Magnífico chalet con vistas al mar y licencia turística en S'Atalaya, Binibeca. Menorca.",
     "ubicacion": "Sant Lluís; Binibeca",
-    "precio": 1700000,
+    "precio": 1295000,
     "metros": 226,
     "metros_parcela": 1120,
     "habitaciones": 4,
@@ -35323,7 +35323,7 @@
       "https://images.bonninsanso.com/5/f/propiedades_fotos_700722_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-04-19T22:31:31.904380",
-    "fecha_ultima_actualizacion": "2026-10-29T12:19:21.560750"
+    "fecha_ultima_actualizacion": "2026-12-30T02:05:08.794193"
   },
   {
     "referencia": "92870",
@@ -38246,32 +38246,6 @@
     ],
     "fecha_scraping": "2026-04-19T22:40:05.345109",
     "fecha_ultima_actualizacion": "2026-12-26T01:13:57.290067"
-  },
-  {
-    "referencia": "1858",
-    "titulo": "SOLARES EN VENTA DE USO RESIDENCIAL",
-    "ubicacion": "Es Mercadal",
-    "precio": 419000,
-    "metros": null,
-    "metros_parcela": 1996,
-    "habitaciones": null,
-    "banos": null,
-    "tipo": "Solar",
-    "estado": null,
-    "piscina": false,
-    "garaje": false,
-    "ascensor": false,
-    "vistas_mar": false,
-    "vendido": false,
-    "alquiler": false,
-    "url_detalle": "http://www.fincasfaro.net/es/ficha/1858/",
-    "inmobiliaria": "Fincas Faro",
-    "imagen_destacada": "http://www.fincasfaro.net/watermark/562787/600x600",
-    "galeria": [
-      "http://www.fincasfaro.net/watermark/562787/600x600"
-    ],
-    "fecha_scraping": "2026-04-19T22:40:13.695548",
-    "fecha_ultima_actualizacion": null
   },
   {
     "referencia": "2060",
@@ -105339,6 +105313,36 @@
       "https://images.bonninsanso.com/e/1/propiedades_fotos_736631_w1200_h900_wm.jpg"
     ],
     "fecha_scraping": "2026-12-29T03:48:44.053224",
+    "fecha_ultima_actualizacion": null
+  },
+  {
+    "referencia": "37349",
+    "titulo": "Solar en Calan Blanes, Ciutadella. Menorca",
+    "ubicacion": "Ciutadella",
+    "precio": 300000,
+    "metros": null,
+    "metros_parcela": 1009,
+    "habitaciones": null,
+    "banos": null,
+    "tipo": "Solar",
+    "estado": "",
+    "piscina": true,
+    "garaje": true,
+    "ascensor": false,
+    "vistas_mar": false,
+    "vendido": false,
+    "alquiler": false,
+    "url_detalle": "https://www.bonninsanso.com/es/compra/solar-en-calan-blanes-ciutadella-menorca/37349/",
+    "inmobiliaria": "Bonnin Sanso",
+    "imagen_destacada": "https://images.bonninsanso.com/2/f/propiedades_fotos_737892_w1200_h900_wm.jpg",
+    "galeria": [
+      "https://images.bonninsanso.com/2/f/propiedades_fotos_737892_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/9/c/propiedades_fotos_737988_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/b/d/propiedades_fotos_737985_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/4/2/propiedades_fotos_737986_w1200_h900_wm.jpg",
+      "https://images.bonninsanso.com/2/b/propiedades_fotos_737987_w1200_h900_wm.jpg"
+    ],
+    "fecha_scraping": "2026-12-30T02:07:31.696667",
     "fecha_ultima_actualizacion": null
   }
 ]
